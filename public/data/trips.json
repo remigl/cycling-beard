@@ -589399,7 +589399,128 @@
     "lodgingName": "",
     "thanks": "",
     "thanksTranslations": {},
-    "pois": [],
+    "pois": [
+      {
+        "title": "Joyful Minowa Shopping Arcade Entrance",
+        "localName": null,
+        "dist": 3252,
+        "kind": "Attraction",
+        "rank": 10,
+        "wikiTitle": null
+      },
+      {
+        "title": "Kanze No Theater",
+        "localName": "観世能楽堂",
+        "dist": 9869,
+        "kind": "Attraction",
+        "rank": 10,
+        "wikiTitle": null
+      },
+      {
+        "title": "Cinderella's Fairy Tale Hall",
+        "localName": "シンデレラのフェアリーテイル・ホール Cinderella's Fairy Tale Hall",
+        "dist": 11340,
+        "kind": "Attraction",
+        "rank": 10,
+        "wikiTitle": "シンデレラのフェアリーテイル・ホール"
+      },
+      {
+        "title": "Big Thunder Mountain",
+        "localName": "ビッグ サンダー マウンテン",
+        "dist": 11499,
+        "kind": "Attraction",
+        "rank": 10,
+        "wikiTitle": "Big Thunder Mountain Railroad"
+      },
+      {
+        "title": "Port Discovery Station",
+        "localName": "ポートディスカバリー・ステーション",
+        "dist": 11999,
+        "kind": "Attraction",
+        "rank": 10,
+        "wikiTitle": null
+      },
+      {
+        "title": "Le musée royal Ueno",
+        "localName": "上野の森美術館",
+        "dist": 1813,
+        "kind": "Musée",
+        "rank": 9,
+        "wikiTitle": null
+      },
+      {
+        "title": "Zemaitis Museum",
+        "localName": null,
+        "dist": 1989,
+        "kind": "Musée",
+        "rank": 9,
+        "wikiTitle": null
+      },
+      {
+        "title": "Japan Football Museum",
+        "localName": "日本サッカーミュージアム",
+        "dist": 2413,
+        "kind": "Musée",
+        "rank": 9,
+        "wikiTitle": "日本サッカーミュージアム"
+      },
+      {
+        "title": "Bank of Japan Currency Museum",
+        "localName": "日本銀行金融研究所貨幣博物館",
+        "dist": 2587,
+        "kind": "Musée",
+        "rank": 9,
+        "wikiTitle": "Currency Museum of the Bank of Japan"
+      },
+      {
+        "title": "Gallery TEN",
+        "localName": null,
+        "dist": 3091,
+        "kind": "Musée",
+        "rank": 9,
+        "wikiTitle": null
+      },
+      {
+        "title": "Artizon Museum",
+        "localName": "アーティゾン美術館",
+        "dist": 3157,
+        "kind": "Musée",
+        "rank": 9,
+        "wikiTitle": "アーティゾン美術館"
+      },
+      {
+        "title": "National Showa Memorial Museum",
+        "localName": "昭和館",
+        "dist": 3687,
+        "kind": "Musée",
+        "rank": 9,
+        "wikiTitle": "National Showa Memorial Museum"
+      },
+      {
+        "title": "Seigetsudo Art Gallery",
+        "localName": "清月堂画廊",
+        "dist": 4317,
+        "kind": "Musée",
+        "rank": 9,
+        "wikiTitle": null
+      },
+      {
+        "title": "Old Shimbashi Station Railway History Exhibition Hall",
+        "localName": "旧新橋停車場鉄道歴史展示室",
+        "dist": 4867,
+        "kind": "Musée",
+        "rank": 9,
+        "wikiTitle": null
+      },
+      {
+        "title": "Japan Traditional Crafts Centre",
+        "localName": null,
+        "dist": 7889,
+        "kind": "Musée",
+        "rank": 9,
+        "wikiTitle": null
+      }
+    ],
     "majorCities": [],
     "topRatedPlaces": [
       {
