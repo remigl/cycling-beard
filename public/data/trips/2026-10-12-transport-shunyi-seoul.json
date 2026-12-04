@@ -6104,7 +6104,128 @@
   "highlights": [],
   "tags": [],
   "weather": null,
-  "pois": [],
+  "pois": [
+    {
+      "title": "HiKR GROUND",
+      "localName": null,
+      "dist": 2427,
+      "kind": "Attraction",
+      "rank": 10,
+      "wikiTitle": null
+    },
+    {
+      "title": "Yeougul",
+      "localName": "여우굴",
+      "dist": 10715,
+      "kind": "Attraction",
+      "rank": 10,
+      "wikiTitle": null
+    },
+    {
+      "title": "Geobukbawi",
+      "localName": "거북바위",
+      "dist": 11803,
+      "kind": "Attraction",
+      "rank": 10,
+      "wikiTitle": null
+    },
+    {
+      "title": "Korea Church 100 Junyeon Memorial Hall",
+      "localName": "한국교회100주년기념관",
+      "dist": 1219,
+      "kind": "Musée",
+      "rank": 9,
+      "wikiTitle": null
+    },
+    {
+      "title": "Areuko Art Museum",
+      "localName": "아르코미술관",
+      "dist": 1702,
+      "kind": "Musée",
+      "rank": 9,
+      "wikiTitle": null
+    },
+    {
+      "title": "Ddeok Museum",
+      "localName": "떡 박물관",
+      "dist": 1908,
+      "kind": "Musée",
+      "rank": 9,
+      "wikiTitle": null
+    },
+    {
+      "title": "Insadong Korea Art Museum",
+      "localName": "인사동한국미술관",
+      "dist": 2021,
+      "kind": "Musée",
+      "rank": 9,
+      "wikiTitle": null
+    },
+    {
+      "title": "National Children's Science Center",
+      "localName": "국립서울과학관",
+      "dist": 2136,
+      "kind": "Musée",
+      "rank": 9,
+      "wikiTitle": null
+    },
+    {
+      "title": "Daboseonggomisul Exhibition Hall",
+      "localName": "다보성고미술전시관",
+      "dist": 2276,
+      "kind": "Musée",
+      "rank": 9,
+      "wikiTitle": null
+    },
+    {
+      "title": "Jippulsaenghwalsa Museum",
+      "localName": "짚풀생활사박물관",
+      "dist": 2284,
+      "kind": "Musée",
+      "rank": 9,
+      "wikiTitle": null
+    },
+    {
+      "title": "Seonggyungwan University Museum",
+      "localName": "성균관대학교박물관",
+      "dist": 2332,
+      "kind": "Musée",
+      "rank": 9,
+      "wikiTitle": null
+    },
+    {
+      "title": "Chojun textile quilt Museum",
+      "localName": "초전섬유 퀼트박물관",
+      "dist": 2337,
+      "kind": "Musée",
+      "rank": 9,
+      "wikiTitle": null
+    },
+    {
+      "title": "Baekak Art Museum",
+      "localName": "백악미술관",
+      "dist": 2356,
+      "kind": "Musée",
+      "rank": 9,
+      "wikiTitle": null
+    },
+    {
+      "title": "Mokin Museum",
+      "localName": "목인박물관",
+      "dist": 2410,
+      "kind": "Musée",
+      "rank": 9,
+      "wikiTitle": "목인박물관"
+    },
+    {
+      "title": "Savina Museum of Contemporary Art",
+      "localName": "사비나 미술관",
+      "dist": 2455,
+      "kind": "Musée",
+      "rank": 9,
+      "wikiTitle": null
+    }
+  ],
   "majorCities": [],
   "topRatedPlaces": [
     {
