@@ -582425,123 +582425,124 @@
     "thanksTranslations": {},
     "pois": [
       {
-        "title": "Guan Shi Neng Le Tang",
+        "title": "Joyful Minowa Shopping Arcade Entrance",
+        "localName": null,
+        "dist": 6196,
+        "kind": "Attraction",
+        "rank": 10,
+        "wikiTitle": null
+      },
+      {
+        "title": "Kanze No Theater",
+        "localName": "観世能楽堂",
         "dist": 7555,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "観世能楽堂"
+        "wikiTitle": null
       },
       {
-        "title": "shindereranofueariteiru-horu Cinderella's Fairy Tale Hall",
+        "title": "Cinderella's Fairy Tale Hall",
+        "localName": "シンデレラのフェアリーテイル・ホール Cinderella's Fairy Tale Hall",
         "dist": 10867,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": "シンデレラのフェアリーテイル・ホール",
-        "localName": "シンデレラのフェアリーテイル・ホール Cinderella's Fairy Tale Hall"
+        "wikiTitle": "シンデレラのフェアリーテイル・ホール"
       },
       {
-        "title": "bitgu sanda maunten",
+        "title": "Big Thunder Mountain",
+        "localName": "ビッグ サンダー マウンテン",
         "dist": 11090,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": "Big Thunder Mountain Railroad",
-        "localName": "ビッグ サンダー マウンテン"
+        "wikiTitle": "Big Thunder Mountain Railroad"
       },
       {
-        "title": "potodeisukabari-suteshiyon",
+        "title": "Port Discovery Station",
+        "localName": "ポートディスカバリー・ステーション",
         "dist": 11404,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "ポートディスカバリー・ステーション"
+        "wikiTitle": null
       },
       {
-        "title": "purometeusu Huo Shan",
+        "title": "Mount Prometheus",
+        "localName": "プロメテウス火山",
         "dist": 11499,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "プロメテウス火山"
+        "wikiTitle": null
       },
       {
-        "title": "amerikanuotafuronto-suteshiyon",
+        "title": "American Waterfront",
+        "localName": "アメリカンウォーターフロント・ステーション",
         "dist": 11799,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "アメリカンウォーターフロント・ステーション"
+        "wikiTitle": null
       },
       {
-        "title": "ateizon Mei Shu Guan",
+        "title": "Artizon Museum",
+        "localName": "アーティゾン美術館",
         "dist": 255,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": "アーティゾン美術館",
-        "localName": "アーティゾン美術館"
+        "wikiTitle": "アーティゾン美術館"
       },
       {
-        "title": "Zhengno Bo Wu Guan",
+        "title": "Kite Museum",
+        "localName": "凧の博物館",
         "dist": 703,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": null,
-        "localName": "凧の博物館"
+        "wikiTitle": null
       },
       {
-        "title": "Ri Ben Yin Xing Jin Rong Yan Jiu Suo Huo Bi Bo Wu Guan",
+        "title": "Bank of Japan Currency Museum",
+        "localName": "日本銀行金融研究所貨幣博物館",
         "dist": 866,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": "Currency Museum of the Bank of Japan",
-        "localName": "日本銀行金融研究所貨幣博物館"
+        "wikiTitle": "Currency Museum of the Bank of Japan"
       },
       {
-        "title": "San Jing Ji Nian Mei Shu Guan",
+        "title": "Mitsui Memorial Museum",
+        "localName": "三井記念美術館",
         "dist": 983,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": "Mitsui Memorial Museum",
-        "localName": "三井記念美術館"
+        "wikiTitle": "Mitsui Memorial Museum"
       },
       {
-        "title": "Qing Yue Tang Hua Lang",
+        "title": "Seigetsudo Art Gallery",
+        "localName": "清月堂画廊",
         "dist": 1263,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": null,
-        "localName": "清月堂画廊"
+        "wikiTitle": null
       },
       {
-        "title": "Zhong Yang Qu Li Zhu De She Hui Jiao Yu Hui Guan-Xiang Tu Zi Liao Guan",
+        "title": "Tsukiji Local Museum",
+        "localName": "中央区立築地社会教育会館・郷土資料館",
         "dist": 1428,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": null,
-        "localName": "中央区立築地社会教育会館・郷土資料館"
+        "wikiTitle": null
       },
       {
         "title": "Zemaitis Museum",
+        "localName": null,
         "dist": 1764,
         "kind": "Musée",
         "rank": 9,
         "wikiTitle": null
       },
       {
-        "title": "Jiu Xin Qiao Ting Che Chang Zhi Dao Li Shi Zhan Shi Shi",
+        "title": "Old Shimbashi Station Railway History Exhibition Hall",
+        "localName": "旧新橋停車場鉄道歴史展示室",
         "dist": 1804,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": null,
-        "localName": "旧新橋停車場鉄道歴史展示室"
-      },
-      {
-        "title": "Zhao He Guan",
-        "dist": 2871,
-        "kind": "Musée",
-        "rank": 9,
-        "wikiTitle": "National Showa Memorial Museum",
-        "localName": "昭和館"
+        "wikiTitle": null
       }
     ],
     "majorCities": [],
@@ -584991,93 +584992,103 @@
     "pois": [
       {
         "title": "Zhong Yao Wen Hua Cai Zi Zhu Men Dong Ping",
+        "localName": "重要文化財 紫竹門東塀",
         "dist": 1381,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "重要文化財 紫竹門東塀"
+        "wikiTitle": null
       },
       {
         "title": "Château de Matsuyama",
+        "localName": "松山城",
         "dist": 1393,
         "kind": "Château / fort",
         "rank": 10,
         "wikiTitle": "松山城 (伊予国)"
       },
       {
+        "title": "Haiku post box",
+        "localName": null,
+        "dist": 1533,
+        "kind": "Attraction",
+        "rank": 10,
+        "wikiTitle": null
+      },
+      {
         "title": "Qiu Shan Xiong Di Sheng Dan De",
+        "localName": "秋山兄弟生誕地",
         "dist": 1868,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "秋山兄弟生誕地"
+        "wikiTitle": null
       },
       {
         "title": "Russia Hei Cemetery roshia Bing Mu De",
+        "localName": "Russia Hei Cemetery ロシア兵墓地",
         "dist": 2140,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "Russia Hei Cemetery ロシア兵墓地"
+        "wikiTitle": null
       },
       {
         "title": "Dao Hou Wen Quan Di Si Fen Tang Chang",
+        "localName": "道後温泉第四分湯場",
         "dist": 3230,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "道後温泉第四分湯場"
+        "wikiTitle": null
       },
       {
         "title": "Dao Houmiyujitku",
+        "localName": "道後ミュージック",
         "dist": 3261,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "道後ミュージック"
+        "wikiTitle": null
       },
       {
         "title": "Dao Houhaikara Tongri",
+        "localName": "道後ﾊｲｶﾗ通り",
         "dist": 3297,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "道後ﾊｲｶﾗ通り"
+        "wikiTitle": null
       },
       {
         "title": "banbizu Tian Shan",
+        "localName": "バンビーズ天山",
         "dist": 3341,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "バンビーズ天山"
+        "wikiTitle": null
       },
       {
-        "title": "Tang Zhu Cheng",
+        "title": "Yuzuki  Castle",
+        "localName": "湯築城",
         "dist": 3346,
         "kind": "Château / fort",
         "rank": 10,
-        "wikiTitle": "湯築城",
-        "localName": "湯築城"
+        "wikiTitle": "湯築城"
       },
       {
-        "title": "Shang Dian Jie",
+        "title": "Shotengai",
+        "localName": "商店街",
         "dist": 3363,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "商店街"
+        "wikiTitle": null
       },
       {
-        "title": "Yuan Sheng Cheng Ji",
+        "title": "Habu-jo Castle Ruins",
+        "localName": "垣生城跡",
         "dist": 3419,
         "kind": "Château / fort",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "垣生城跡"
+        "wikiTitle": null
       },
       {
         "title": "Shinrokaku",
+        "localName": "振鷺閣",
         "dist": 3431,
         "kind": "Attraction",
         "rank": 10,
@@ -585085,27 +585096,19 @@
       },
       {
         "title": "Suan E",
+        "localName": "算額",
         "dist": 3619,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "算額"
+        "wikiTitle": null
       },
       {
         "title": "tenisukoto",
+        "localName": "テニスコート",
         "dist": 3760,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "テニスコート"
-      },
-      {
-        "title": "Lian Hua Si Song Shan Shi",
-        "dist": 3873,
-        "kind": "Attraction",
-        "rank": 10,
-        "wikiTitle": null,
-        "localName": "蓮華寺  松山市"
+        "wikiTitle": null
       }
     ],
     "majorCities": [],
