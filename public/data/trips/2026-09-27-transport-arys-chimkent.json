@@ -691,123 +691,123 @@
   "pois": [
     {
       "title": "Zindan",
+      "localName": "Зиндан",
       "dist": 1425,
       "kind": "Attraction",
       "rank": 10,
-      "wikiTitle": null,
-      "localName": "Зиндан"
+      "wikiTitle": null
     },
     {
-      "title": "Shymkent qamaly",
+      "title": "Hilfort of Shymkent",
+      "localName": "Шымкент қамалы",
       "dist": 1536,
       "kind": "Attraction",
       "rank": 10,
-      "wikiTitle": null,
-      "localName": "Шымкент қамалы"
+      "wikiTitle": null
     },
     {
       "title": "Tserkov' Nikolaya Chudotvortsa",
+      "localName": "Церковь Николая Чудотворца",
       "dist": 2243,
       "kind": "Attraction",
       "rank": 10,
-      "wikiTitle": null,
-      "localName": "Церковь Николая Чудотворца"
+      "wikiTitle": null
     },
     {
       "title": "Aviatoram-uchastnikam Velikoy Otechestvennoy voyny",
+      "localName": "Авиаторам-участникам Великой Отечественной войны",
       "dist": 3956,
       "kind": "Attraction",
       "rank": 10,
-      "wikiTitle": null,
-      "localName": "Авиаторам-участникам Великой Отечественной войны"
+      "wikiTitle": null
     },
     {
-      "title": "Dom kul'tury <<Metallurg>>",
-      "dist": 4112,
+      "title": "Universitet <<Miras>>",
+      "localName": "Университет «Мирас»",
+      "dist": 4120,
       "kind": "Attraction",
       "rank": 10,
-      "wikiTitle": null,
-      "localName": "Дом культуры «Металлург»"
+      "wikiTitle": null
     },
     {
-      "title": "Zoopark",
+      "title": "Zoo",
+      "localName": "Зоопарк",
       "dist": 8789,
       "kind": "Attraction",
       "rank": 10,
-      "wikiTitle": null,
-      "localName": "Зоопарк"
+      "wikiTitle": null
     },
     {
-      "title": "Mirali baba kumbezi",
+      "title": "Bobo Mirali Mausoleum",
+      "localName": "Мірәлі баба күмбезі",
       "dist": 11847,
       "kind": "Attraction",
       "rank": 10,
-      "wikiTitle": null,
-      "localName": "Мірәлі баба күмбезі"
+      "wikiTitle": null
     },
     {
       "title": "Muzey zhertv politicheskikh repressiy",
+      "localName": "Музей жертв политических репрессий",
       "dist": 3633,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": null,
-      "localName": "Музей жертв политических репрессий"
+      "wikiTitle": null
+    },
+    {
+      "title": "South kazakh regional studies and history museum",
+      "localName": null,
+      "dist": 9430,
+      "kind": "Musée",
+      "rank": 9,
+      "wikiTitle": null
     },
     {
       "title": "Ulken Saghat",
+      "localName": "Үлкен Сағат",
       "dist": 95,
       "kind": "Monument / ruines",
       "rank": 8,
-      "wikiTitle": null,
-      "localName": "Үлкен Сағат"
+      "wikiTitle": null
     },
     {
-      "title": "Tauelsizdik monumenti",
+      "title": "Mavzoley Koshkar-Ata",
+      "localName": "Мавзолей Кошкар-Ата",
+      "dist": 1188,
+      "kind": "Monument / ruines",
+      "rank": 8,
+      "wikiTitle": null
+    },
+    {
+      "title": "Independence Monument",
+      "localName": "Тәуелсіздік монументі",
       "dist": 1441,
       "kind": "Monument / ruines",
       "rank": 8,
-      "wikiTitle": "Монумент Независимости (Шымкент)",
-      "localName": "Тәуелсіздік монументі"
+      "wikiTitle": "Монумент Независимости (Шымкент)"
     },
     {
       "title": "Aliya Moldagulova",
+      "localName": "Алия Молдагулова",
       "dist": 2865,
       "kind": "Monument / ruines",
       "rank": 8,
-      "wikiTitle": null,
-      "localName": "Алия Молдагулова"
+      "wikiTitle": null
+    },
+    {
+      "title": "Bauyrzhan Momyshuly",
+      "localName": null,
+      "dist": 2968,
+      "kind": "Monument / ruines",
+      "rank": 8,
+      "wikiTitle": null
     },
     {
       "title": "Obelisk Veteranam VOV",
+      "localName": "Обелиск Ветеранам ВОВ",
       "dist": 3702,
       "kind": "Monument / ruines",
       "rank": 8,
-      "wikiTitle": null,
-      "localName": "Обелиск Ветеранам ВОВ"
-    },
-    {
-      "title": "Munaytpasov Khadzhimukan",
-      "dist": 4041,
-      "kind": "Monument / ruines",
-      "rank": 8,
-      "wikiTitle": "Мунайтпасов, Хаджимукан",
-      "localName": "Мунайтпасов Хаджимукан"
-    },
-    {
-      "title": "V. I. Leninu",
-      "dist": 4049,
-      "kind": "Monument / ruines",
-      "rank": 8,
-      "wikiTitle": null,
-      "localName": "В. И. Ленину"
-    },
-    {
-      "title": "Uchenikam shkoly No 4 pogibshim v boyakh za Rodinu v 1941-1945 g",
-      "dist": 4354,
-      "kind": "Monument / ruines",
-      "rank": 8,
-      "wikiTitle": null,
-      "localName": "Ученикам школы № 4 погибшим в боях за Родину в 1941-1945 г"
+      "wikiTitle": null
     }
   ],
   "majorCities": [],
