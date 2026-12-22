@@ -1412,124 +1412,124 @@
   "weather": null,
   "pois": [
     {
+      "title": "10,000 Cherry Trees for viewing",
+      "localName": null,
+      "dist": 686,
+      "kind": "Attraction",
+      "rank": 10,
+      "wikiTitle": null
+    },
+    {
       "title": "Yan Wu Ju Shi Yan Wu Huang Shen She",
+      "localName": "岩屋巨石 岩屋荒神社",
       "dist": 935,
       "kind": "Attraction",
       "rank": 10,
-      "wikiTitle": null,
-      "localName": "岩屋巨石 岩屋荒神社"
+      "wikiTitle": null
     },
     {
       "title": "Da Zheng Tian Huang Yu Da Dian Ji Nian Congno Mu",
+      "localName": "大正天皇御大典記念樅ノ木",
       "dist": 1173,
       "kind": "Attraction",
       "rank": 10,
-      "wikiTitle": null,
-      "localName": "大正天皇御大典記念樅ノ木"
+      "wikiTitle": null
+    },
+    {
+      "title": "Free wifi",
+      "localName": null,
+      "dist": 6513,
+      "kind": "Attraction",
+      "rank": 10,
+      "wikiTitle": null
     },
     {
       "title": "gokato",
+      "localName": "ゴーカート",
       "dist": 9121,
       "kind": "Attraction",
       "rank": 10,
-      "wikiTitle": null,
-      "localName": "ゴーカート"
+      "wikiTitle": null
     },
     {
       "title": "itsuka Laita Dao",
+      "localName": "いつか来た道",
       "dist": 9188,
       "kind": "Attraction",
       "rank": 10,
-      "wikiTitle": null,
-      "localName": "いつか来た道"
+      "wikiTitle": null
     },
     {
       "title": "onomichi Li Shi Bo Wu Guan",
+      "localName": "おのみち歴史博物館",
       "dist": 182,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": null,
-      "localName": "おのみち歴史博物館"
+      "wikiTitle": null
     },
     {
-      "title": "Zhong Cun Xian Ji Jiu Ju",
+      "title": "Kenkichi_Nakamura",
+      "localName": "中村憲吉旧居",
       "dist": 416,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": "中村憲吉",
-      "localName": "中村憲吉旧居"
+      "wikiTitle": "中村憲吉"
     },
     {
       "title": "Jing Tu Si Bao Wu Guan",
+      "localName": "浄土寺宝物館",
       "dist": 713,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": null,
-      "localName": "浄土寺宝物館"
+      "wikiTitle": null
     },
     {
       "title": "Fu Mei Zi Ji Nian Guan",
+      "localName": "芙美子記念館",
       "dist": 752,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": null,
-      "localName": "芙美子記念館"
+      "wikiTitle": null
+    },
+    {
+      "title": "Li Yuan Li Shi Min Su Zi Liao Guan",
+      "localName": "栗原歴史民俗資料館",
+      "dist": 2092,
+      "kind": "Musée",
+      "rank": 9,
+      "wikiTitle": null
     },
     {
       "title": "Shan Botondo&kokeshino Guan",
+      "localName": "山波とんど&こけしの館",
       "dist": 2610,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": null,
-      "localName": "山波とんど&こけしの館"
+      "wikiTitle": null
     },
     {
       "title": "Shi Mingiyarari",
+      "localName": "市民ギャラリー",
       "dist": 2647,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": null,
-      "localName": "市民ギャラリー"
+      "wikiTitle": null
     },
     {
       "title": "Da Bang Qi Deng Tai Ji Nian Guan(Jiu Da Bang Qi Tong Hang Chao Liu Xin Hao Suo)",
+      "localName": "大浜埼灯台記念館（旧大浜崎通航潮流信号所）",
       "dist": 6321,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": null,
-      "localName": "大浜埼灯台記念館（旧大浜崎通航潮流信号所）"
+      "wikiTitle": null
     },
     {
       "title": "Yin Dao Shui Jun Cheng",
+      "localName": "因島水軍城",
       "dist": 9602,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": "因島水軍城",
-      "localName": "因島水軍城"
-    },
-    {
-      "title": "Wei Dao Shi Yin Dao Shi Liao Guan",
-      "dist": 9694,
-      "kind": "Musée",
-      "rank": 9,
-      "wikiTitle": null,
-      "localName": "尾道市因島史料館"
-    },
-    {
-      "title": "Mi Lei Zhi Li Mei Shu Guan",
-      "dist": 9912,
-      "kind": "Musée",
-      "rank": 9,
-      "wikiTitle": null,
-      "localName": "弥勒之里美術館"
-    },
-    {
-      "title": "Feng Xing Suo Ji",
-      "dist": 541,
-      "kind": "Monument / ruines",
-      "rank": 8,
-      "wikiTitle": null,
-      "localName": "奉行所跡"
+      "wikiTitle": "因島水軍城"
     }
   ],
   "majorCities": [],
