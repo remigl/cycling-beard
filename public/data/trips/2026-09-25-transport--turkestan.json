@@ -2658,122 +2658,123 @@
   "pois": [
     {
       "title": "Saulet eskertkishi",
+      "localName": "Сәулет ескерткіші",
       "dist": 3878,
       "kind": "Attraction",
       "rank": 10,
-      "wikiTitle": null,
-      "localName": "Сәулет ескерткіші"
+      "wikiTitle": null
     },
     {
-      "title": "Tuye kerueni",
+      "title": "Camel caravan",
+      "localName": "Түйе керуені",
       "dist": 3920,
       "kind": "Attraction",
       "rank": 10,
-      "wikiTitle": null,
-      "localName": "Түйе керуені"
+      "wikiTitle": null
     },
     {
       "title": "<<Aziret Sultan>> Ulttyq tarikhi-madeni muzey-qoryghy",
+      "localName": "«Әзірет Сұлтан» Ұлттық тарихи-мәдени музей-қорығы",
       "dist": 3680,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": "Әзірет Сұлтан қорық-мұражайы",
-      "localName": "«Әзірет Сұлтан» Ұлттық тарихи-мәдени музей-қорығы"
+      "wikiTitle": "Әзірет Сұлтан қорық-мұражайы"
     },
     {
       "title": "Shyghys Monshasy",
+      "localName": "Шығыс Моншасы",
       "dist": 4011,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": null,
-      "localName": "Шығыс Моншасы"
+      "wikiTitle": null
     },
     {
       "title": "Mausolée de Khoja Ahmed Yasavi",
+      "localName": "Қожа Ахмет Ясауи кесенесі",
       "dist": 4023,
       "kind": "Musée",
       "rank": 9,
       "wikiTitle": "Mausoleum of Khoja Ahmed Yasawi"
     },
     {
-      "title": "Etnografiyalyq Murazhay",
+      "title": "Ethnographic Museum",
+      "localName": "Этнографиялық Мұражай",
       "dist": 4096,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": null,
-      "localName": "Этнографиялық Мұражай"
+      "wikiTitle": null
     },
     {
-      "title": "\"Aziret Sultan\" Ulttyq Tarikhi-Madeni Murazhay Qoryghy",
+      "title": "National Historical and Cultural Museum-Reserve \"Azret Sultan\"",
+      "localName": "\"Әзірет Сұлтан\" Ұлттық Тарихи-Мәдени Мұражай Қорығы",
       "dist": 4116,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": null,
-      "localName": "\"Әзірет Сұлтан\" Ұлттық Тарихи-Мәдени Мұражай Қорығы"
+      "wikiTitle": null
     },
     {
-      "title": "Qozha Akhmet Yasaui murazhayy",
+      "title": "Museum of Khoja Ahmed Yasawi",
+      "localName": "Қожа Ахмет Ясауи мұражайы",
       "dist": 4146,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": null,
-      "localName": "Қожа Ахмет Ясауи мұражайы"
+      "wikiTitle": null
     },
     {
-      "title": "Uly Dala Eli Murazhayy",
+      "title": "Great Steppe Country Center",
+      "localName": "Ұлы Дала Елі Мұражайы",
       "dist": 4254,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": null,
-      "localName": "Ұлы Дала Елі Мұражайы"
+      "wikiTitle": null
     },
     {
       "title": "Turkistan Murazhayy",
+      "localName": "Түркістан Мұражайы",
       "dist": 4302,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": null,
-      "localName": "Түркістан Мұражайы"
+      "wikiTitle": null
     },
     {
       "title": "Tungghysh Prezident Murazhayy",
+      "localName": "Тұңғыш Президент Мұражайы",
       "dist": 4445,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": null,
-      "localName": "Тұңғыш Президент Мұражайы"
+      "wikiTitle": null
     },
     {
       "title": "Nazir Torekululy muzey",
+      "localName": "Назир Торекулулы музей",
       "dist": 4611,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": null,
-      "localName": "Назир Торекулулы музей"
+      "wikiTitle": null
     },
     {
       "title": "Muzey turkologii imeni B.Kenzhebayuly",
+      "localName": "Музей туркологии имени Б.Кенжебайулы",
       "dist": 5324,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": null,
-      "localName": "Музей туркологии имени Б.Кенжебайулы"
+      "wikiTitle": null
     },
     {
       "title": "Pamyatnik M.Poshanov",
+      "localName": "Памятник М.Пошанов",
       "dist": 1754,
       "kind": "Monument / ruines",
       "rank": 8,
-      "wikiTitle": null,
-      "localName": "Памятник М.Пошанов"
+      "wikiTitle": null
     },
     {
-      "title": "Pamyatnik Abylay khan",
+      "title": "Ablai Khan",
+      "localName": "Памятник Абылай хан",
       "dist": 1766,
       "kind": "Monument / ruines",
       "rank": 8,
-      "wikiTitle": null,
-      "localName": "Памятник Абылай хан"
+      "wikiTitle": null
     }
   ],
   "majorCities": [],
