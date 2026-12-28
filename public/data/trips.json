@@ -549493,23 +549493,24 @@
     "thanksTranslations": {},
     "pois": [
       {
-        "title": "kartuli khalkhuri simgherisa da sak'ravebis sakhelmts'ipo muzeumi",
+        "title": "State museum of Georgian folk songs and musical instruments",
+        "localName": "ქართული ხალხური სიმღერისა და საკრავების სახელმწიფო მუზეუმი",
         "dist": 66,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": null,
-        "localName": "ქართული ხალხური სიმღერისა და საკრავების სახელმწიფო მუზეუმი"
+        "wikiTitle": null
       },
       {
-        "title": "tbilisis ist'oriul-etnograpiuli muzeumi",
+        "title": "Tbilisi History Museum",
+        "localName": "თბილისის ისტორიულ-ეთნოგრაფიული მუზეუმი",
         "dist": 155,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": "თბილისის ისტორიულ-ეთნოგრაფიული მუზეუმი",
-        "localName": "თბილისის ისტორიულ-ეთნოგრაფიული მუზეუმი"
+        "wikiTitle": "თბილისის ისტორიულ-ეთნოგრაფიული მუზეუმი"
       },
       {
         "title": "Musée des beaux-arts Shalva Amiranashvili",
+        "localName": "შალვა ამირანაშვილის სახელობის საქართველოს ხელოვნების სახელმწიფო მუზეუმი",
         "dist": 852,
         "kind": "Musée",
         "rank": 9,
@@ -549517,6 +549518,7 @@
       },
       {
         "title": "Musée de l'occupation soviétique",
+        "localName": "საბჭოთა ოკუპაციის მუზეუმი",
         "dist": 955,
         "kind": "Musée",
         "rank": 9,
@@ -549524,90 +549526,91 @@
       },
       {
         "title": "Musée national géorgien",
+        "localName": "საქართველოს ეროვნული მუზეუმი",
         "dist": 985,
         "kind": "Musée",
         "rank": 9,
         "wikiTitle": "საქართველოს ეროვნული მუზეუმი"
       },
       {
-        "title": "lado gudiashvilis sakhelobis galerea",
+        "title": "Lado Gudiashvili gallery (foundation)",
+        "localName": "ლადო გუდიაშვილის სახელობის გალერეა",
         "dist": 1110,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": null,
-        "localName": "ლადო გუდიაშვილის სახელობის გალერეა"
+        "wikiTitle": null
       },
       {
-        "title": "giorgi leonidzis sakhelobis kartuli lit'erat'uris sakhelmts'ipo muzeumi",
+        "title": "Giorgi Leonidze State Museum of Literature",
+        "localName": "გიორგი ლეონიძის სახელობის ქართული ლიტერატურის სახელმწიფო მუზეუმი",
         "dist": 1319,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": "საქართველოს გიორგი ლეონიძის სახელობის ქართული ლიტერატურის სახელმწიფო მუზეუმი",
-        "localName": "გიორგი ლეონიძის სახელობის ქართული ლიტერატურის სახელმწიფო მუზეუმი"
+        "wikiTitle": "საქართველოს გიორგი ლეონიძის სახელობის ქართული ლიტერატურის სახელმწიფო მუზეუმი"
       },
       {
-        "title": "ilia ch'avch'avadzis lit'erat'urul-memorialuri muzeumi",
+        "title": "Ilia Chavchavadze Literary-Memorial Museum",
+        "localName": "ილია ჭავჭავაძის ლიტერატურულ-მემორიალური მუზეუმი",
         "dist": 1573,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": null,
-        "localName": "ილია ჭავჭავაძის ლიტერატურულ-მემორიალური მუზეუმი"
+        "wikiTitle": null
       },
       {
-        "title": "elene akhvledianis sakhl-museumi",
+        "title": "Elene Akhvlediani House Museum",
+        "localName": "ელენე ახვლედიანის სახლ-მუსეუმი",
         "dist": 2322,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": null,
-        "localName": "ელენე ახვლედიანის სახლ-მუსეუმი"
+        "wikiTitle": null
       },
       {
-        "title": "nik'o pirosmanashvilis sakhelmts'ipo muzeumi",
+        "title": "State Museum of Niko Pirosmanashvili",
+        "localName": "ნიკო ფიროსმანაშვილის სახელმწიფო მუზეუმი",
         "dist": 3264,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": null,
-        "localName": "ნიკო ფიროსმანაშვილის სახელმწიფო მუზეუმი"
+        "wikiTitle": null
       },
       {
-        "title": "sopik'o ch'iaureli",
+        "title": "Sofiko Chiaureli",
+        "localName": "სოფიკო ჭიაურელი",
         "dist": 141,
         "kind": "Monument / ruines",
         "rank": 8,
-        "wikiTitle": "Памятник Софико Чиаурели",
-        "localName": "სოფიკო ჭიაურელი"
+        "wikiTitle": "Памятник Софико Чиаурели"
       },
       {
-        "title": "aleksandre p'ushk'ini",
+        "title": "Alexander Pushkin",
+        "localName": "ალექსანდრე პუშკინი",
         "dist": 769,
         "kind": "Monument / ruines",
         "rank": 8,
-        "wikiTitle": "ალექსანდრე პუშკინის ბიუსტი თბილისში",
-        "localName": "ალექსანდრე პუშკინი"
+        "wikiTitle": "ალექსანდრე პუშკინის ბიუსტი თბილისში"
       },
       {
-        "title": "nik'oloz baratashvili",
+        "title": "Nikoloz Baratashvili",
+        "localName": "ნიკოლოზ ბარათაშვილი",
         "dist": 816,
         "kind": "Monument / ruines",
         "rank": 8,
-        "wikiTitle": null,
-        "localName": "ნიკოლოზ ბარათაშვილი"
+        "wikiTitle": null
       },
       {
-        "title": "grigol abashidze",
+        "title": "Grigol Abashidze",
+        "localName": "გრიგოლ აბაშიძე",
         "dist": 1012,
         "kind": "Monument / ruines",
         "rank": 8,
-        "wikiTitle": null,
-        "localName": "გრიგოლ აბაშიძე"
+        "wikiTitle": null
       },
       {
-        "title": "300 aragvelis memoriali",
+        "title": "300 Aragveli Memorial",
+        "localName": "300 არაგველის მემორიალი",
         "dist": 1033,
         "kind": "Monument / ruines",
         "rank": 8,
-        "wikiTitle": "სამასი არაგველი",
-        "localName": "300 არაგველის მემორიალი"
+        "wikiTitle": "სამასი არაგველი"
       }
     ],
     "majorCities": [],
@@ -563127,23 +563130,24 @@
     "thanksTranslations": {},
     "pois": [
       {
-        "title": "Xiang Qin Jiao",
+        "title": "Dating corner",
+        "localName": "相亲角",
         "dist": 1011,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "相亲角"
+        "wikiTitle": null
       },
       {
-        "title": "Kuan Zhai Xiang Zi",
+        "title": "Wide and Narrow Street",
+        "localName": "宽窄巷子",
         "dist": 1242,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "宽窄巷子"
+        "wikiTitle": null
       },
       {
         "title": "Dragon Old Streets",
+        "localName": null,
         "dist": 1292,
         "kind": "Attraction",
         "rank": 10,
@@ -563151,99 +563155,99 @@
       },
       {
         "title": "Cheng Dou Zhuan Diao Lao De Tu",
+        "localName": "成都砖雕老地图",
         "dist": 1388,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "成都砖雕老地图"
+        "wikiTitle": null
       },
       {
-        "title": "Yong Ling",
+        "title": "Yongling Mausoleum",
+        "localName": "永陵",
         "dist": 2275,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": "王建墓",
-        "localName": "永陵"
+        "wikiTitle": "王建墓"
       },
       {
         "title": "Kong Ming Yuan",
+        "localName": "孔明苑",
         "dist": 2366,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "孔明苑"
+        "wikiTitle": null
       },
       {
-        "title": "Hua Xi Ba",
+        "title": "Huaxiba",
+        "localName": "华西坝",
         "dist": 2496,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "华西坝"
+        "wikiTitle": null
       },
       {
-        "title": "An Shun Lang Qiao",
+        "title": "Ashun Covered Bridge",
+        "localName": "安顺廊桥",
         "dist": 2909,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "安顺廊桥"
+        "wikiTitle": null
       },
       {
         "title": "Chun Ye Xi Yu Yuan",
+        "localName": "春夜喜雨园",
         "dist": 3596,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "春夜喜雨园"
+        "wikiTitle": null
+      },
+      {
+        "title": "Fangcao Cultural and Creative Block",
+        "localName": "芳草街小吃街",
+        "dist": 3733,
+        "kind": "Attraction",
+        "rank": 10,
+        "wikiTitle": null
       },
       {
         "title": "Kong Que",
+        "localName": "孔雀",
         "dist": 6302,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "孔雀"
+        "wikiTitle": null
       },
       {
         "title": "Yang Tuo",
+        "localName": "羊驼",
         "dist": 6311,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "羊驼"
+        "wikiTitle": null
       },
       {
         "title": "Niao Dan Zhan Shi Qu",
+        "localName": "鸟蛋展示区",
         "dist": 6319,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "鸟蛋展示区"
+        "wikiTitle": null
       },
       {
         "title": "Ai Ma",
+        "localName": "矮马",
         "dist": 6324,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "矮马"
+        "wikiTitle": null
       },
       {
         "title": "Hai Bao Chi",
+        "localName": "海豹池",
         "dist": 6338,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "海豹池"
-      },
-      {
-        "title": "Huo Lie Niao",
-        "dist": 6346,
-        "kind": "Attraction",
-        "rank": 10,
-        "wikiTitle": null,
-        "localName": "火烈鸟"
+        "wikiTitle": null
       }
     ],
     "majorCities": [],
@@ -569118,124 +569122,124 @@
     "thanksTranslations": {},
     "pois": [
       {
-        "title": "Ding Yuan",
+        "title": "Ding park",
+        "localName": "鼎园",
         "dist": 3305,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "鼎园"
+        "wikiTitle": null
       },
       {
-        "title": "Mi Heng Mu",
+        "title": "Miheng tomb",
+        "localName": "祢衡墓",
         "dist": 3722,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "祢衡墓"
+        "wikiTitle": null
       },
       {
         "title": "Chi Bi Zhi Zhan Quan Jing Hua Guan",
+        "localName": "赤壁之战全景画馆",
         "dist": 3949,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "赤壁之战全景画馆"
+        "wikiTitle": null
       },
       {
         "title": "Huang He Lou Gong Yuan",
+        "localName": "黄鹤楼公园",
         "dist": 4077,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "黄鹤楼公园"
+        "wikiTitle": null
       },
       {
         "title": "Yuan Bo Yuan Dong Men",
+        "localName": "園博園東門",
         "dist": 7707,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "園博園東門"
+        "wikiTitle": null
       },
       {
         "title": "Han Kou Li",
+        "localName": "漢口里",
         "dist": 7790,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "漢口里"
+        "wikiTitle": null
       },
       {
         "title": "Da Zong Tong Li Yuan Hong Zhi Mu",
+        "localName": "大总统黎元洪之墓",
         "dist": 10351,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "大总统黎元洪之墓"
+        "wikiTitle": null
       },
       {
         "title": "Chu Shi",
+        "localName": "楚市",
         "dist": 11819,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "楚市"
+        "wikiTitle": null
       },
       {
-        "title": "Wu Han Mei Shu Guan",
+        "title": "Wuhan Art Museum",
+        "localName": "武汉美术馆",
         "dist": 182,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": null,
-        "localName": "武汉美术馆"
+        "wikiTitle": null
       },
       {
-        "title": "Ba Qi Hui Yi Hui Zhi Ji Nian Guan",
+        "title": "Memorial Hall of the August 7th Meeting",
+        "localName": "八七会议会址纪念馆",
         "dist": 724,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": null,
-        "localName": "八七会议会址纪念馆"
+        "wikiTitle": null
       },
       {
-        "title": "Jiang Han Guan Bo Wu Guan",
+        "title": "Hankow Customs House Museum",
+        "localName": "江汉关博物馆",
         "dist": 781,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": null,
-        "localName": "江汉关博物馆"
+        "wikiTitle": null
       },
       {
         "title": "Wu Han Guo Min Zheng Fu Jiu Zhi Ji Nian Guan",
+        "localName": "武汉国民政府旧址纪念馆",
         "dist": 1013,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": null,
-        "localName": "武汉国民政府旧址纪念馆"
+        "wikiTitle": null
       },
       {
         "title": "Hu Bei Sheng De Zhi Bo Wu Guan",
+        "localName": "湖北省地质博物馆",
         "dist": 2542,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": null,
-        "localName": "湖北省地质博物馆"
+        "wikiTitle": null
       },
       {
         "title": "Su Lian Kong Jun Zhi Yuan Dui Lie Shi Mu",
+        "localName": "苏联空军志愿队烈士墓",
         "dist": 3079,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": null,
-        "localName": "苏联空军志愿队烈士墓"
+        "wikiTitle": null
       },
       {
         "title": "Mao Ze Dong Tong Zhi Gu Ju",
+        "localName": "毛泽东同志故居",
         "dist": 3546,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": null,
-        "localName": "毛泽东同志故居"
+        "wikiTitle": null
       }
     ],
     "majorCities": [],
@@ -573134,124 +573138,124 @@
     "thanksTranslations": {},
     "pois": [
       {
-        "title": "He Hua Shi Chang",
+        "title": "Lotus Bazaar",
+        "localName": "荷花市场",
         "dist": 1626,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "荷花市场"
+        "wikiTitle": null
       },
       {
-        "title": "Zhang Lang",
+        "title": "Long Corridor",
+        "localName": "长廊",
         "dist": 1643,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "长廊"
+        "wikiTitle": null
       },
       {
-        "title": "Tuan Cheng",
+        "title": "Round City",
+        "localName": "团城",
         "dist": 1925,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "团城"
+        "wikiTitle": null
       },
       {
-        "title": "Zhen Fei Jing",
+        "title": "Well of Concubine Zhen",
+        "localName": "珍妃井",
         "dist": 2735,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": "Consort Zhen",
-        "localName": "珍妃井"
+        "wikiTitle": "Consort Zhen"
       },
       {
-        "title": "Jiu Long Bi",
+        "title": "Nine Dragons Screen",
+        "localName": "九龙壁",
         "dist": 2983,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "九龙壁"
+        "wikiTitle": null
       },
       {
-        "title": "Li Da Zhao Gu Ju",
+        "title": "Former residence of Li Dazhao",
+        "localName": "李大钊故居",
         "dist": 3430,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "李大钊故居"
+        "wikiTitle": null
       },
       {
-        "title": "Bei Jing Gu Guan Xiang Tai",
+        "title": "Beijing Ancient Observatory",
+        "localName": "北京古观象台",
         "dist": 6082,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": "Beijing Ancient Observatory",
-        "localName": "北京古观象台"
+        "wikiTitle": "Beijing Ancient Observatory"
       },
       {
-        "title": "Er Xiao Men",
+        "title": "The Old Gate",
+        "localName": "二校门",
         "dist": 8419,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "二校门"
+        "wikiTitle": null
       },
       {
         "title": "Ri Gui",
+        "localName": "日晷",
         "dist": 8517,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "日晷"
+        "wikiTitle": null
       },
       {
         "title": "Shui Mu Qing Hua",
+        "localName": "水木清华",
         "dist": 8693,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": "水木清华",
-        "localName": "水木清华"
+        "wikiTitle": "水木清华"
       },
       {
         "title": "He Tang Yue Se",
+        "localName": "荷塘月色",
         "dist": 8716,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "荷塘月色"
+        "wikiTitle": null
       },
       {
         "title": "Yuan Ming Yuan Sheng Shi Quan Jing",
+        "localName": "圆明园盛时全景",
         "dist": 9758,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "圆明园盛时全景"
+        "wikiTitle": null
       },
       {
-        "title": "Can Hong Qiao",
+        "title": "Ruin of Iris Bridge",
+        "localName": "残虹桥",
         "dist": 9906,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "残虹桥"
+        "wikiTitle": null
       },
       {
-        "title": "Hai Yue Kai Jin",
+        "title": "Sea and Mountains Open Your Mind",
+        "localName": "海岳开襟",
         "dist": 9917,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "海岳开襟"
+        "wikiTitle": null
       },
       {
-        "title": "Can Gong Qiao",
+        "title": "Ruin of Arc Bridge",
+        "localName": "残拱桥",
         "dist": 9923,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "残拱桥"
+        "wikiTitle": null
       }
     ],
     "majorCities": [],
@@ -588521,85 +588525,79 @@
     "pois": [
       {
         "title": "Bai Shen Sheno Yan Jiao",
+        "localName": "白神社の岩礁",
         "dist": 1908,
         "kind": "Attraction",
         "rank": 10,
-        "wikiTitle": null,
-        "localName": "白神社の岩礁"
+        "wikiTitle": null
       },
       {
         "title": "Musée d'art contemporain de Hiroshima",
+        "localName": "現代美術館",
         "dist": 1465,
         "kind": "Musée",
         "rank": 9,
         "wikiTitle": "広島市現代美術館"
       },
       {
-        "title": "Lai Shan Yang Shi Ji Zi Liao Guan",
-        "dist": 1773,
-        "kind": "Musée",
-        "rank": 9,
-        "wikiTitle": "頼山陽史跡資料館",
-        "localName": "頼山陽史跡資料館"
-      },
-      {
-        "title": "Guang Dao Shi Shui Dao Zi Liao Guan",
+        "title": "Waterworks Museum",
+        "localName": "広島市水道資料館",
         "dist": 2098,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": null,
-        "localName": "広島市水道資料館"
+        "wikiTitle": null
       },
       {
-        "title": "Guang Dao Shi Jian Kangzukurisenta Jian Kang Ke Xue Guan",
+        "title": "Hiroshima health sciences museum",
+        "localName": "広島市健康づくりセンター健康科学館",
         "dist": 3003,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": null,
-        "localName": "広島市健康づくりセンター健康科学館"
+        "wikiTitle": null
       },
       {
-        "title": "Fu Zhong Ting Li Shi Min Su Zi Liao Guan",
+        "title": "Fuchu Town History and Folklore Museum",
+        "localName": "府中町歴史民俗資料館",
         "dist": 3208,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": null,
-        "localName": "府中町歴史民俗資料館"
+        "wikiTitle": null
       },
       {
-        "title": "Jiang Bo Shan Qi Xiang Guan",
+        "title": "HIroshima City Ebayama Museum of Meteorogy",
+        "localName": "江波山気象館",
         "dist": 5144,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": "広島市江波山気象館",
-        "localName": "江波山気象館"
+        "wikiTitle": "広島市江波山気象館"
       },
       {
-        "title": "Quan Mei Shu Guan",
-        "dist": 7407,
-        "kind": "Musée",
-        "rank": 9,
-        "wikiTitle": null,
-        "localName": "泉美術館"
-      },
-      {
-        "title": "numaji Jiao Tongmiyujiamu(Guang Dao Shi Jiao Tong Ke Xue Guan}",
+        "title": "Hiroshima City Transportation Museum",
+        "localName": "ヌマジ交通ミュージアム（広島市交通科学館｝",
         "dist": 8950,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": "Hiroshima City Transportation Museum",
-        "localName": "ヌマジ交通ミュージアム（広島市交通科学館｝"
+        "wikiTitle": "Hiroshima City Transportation Museum"
       },
       {
         "title": "Bino Li Gong Fang",
+        "localName": "筆の里工房",
         "dist": 11252,
         "kind": "Musée",
         "rank": 9,
-        "wikiTitle": "筆の里工房",
-        "localName": "筆の里工房"
+        "wikiTitle": "筆の里工房"
+      },
+      {
+        "title": "Mao Fa Bei",
+        "localName": "毛髪碑",
+        "dist": 2024,
+        "kind": "Monument / ruines",
+        "rank": 8,
+        "wikiTitle": null
       },
       {
         "title": "Cénotaphe du mémorial pour les victimes de la bombe",
+        "localName": "原爆死没者慰霊碑",
         "dist": 2084,
         "kind": "Monument / ruines",
         "rank": 8,
@@ -588607,35 +588605,43 @@
       },
       {
         "title": "Ri Ben Fa Song Dian Zhu Shi Hui She Zhong Guo Zhi Dian Yuan Bao Xun Zhi Zhe Wei Ling Bei",
+        "localName": "日本発送電株式会社中国支店 原爆殉職者慰霊碑",
         "dist": 2426,
         "kind": "Monument / ruines",
         "rank": 8,
-        "wikiTitle": null,
-        "localName": "日本発送電株式会社中国支店 原爆殉職者慰霊碑"
+        "wikiTitle": null
       },
       {
         "title": "Wan Dai Qiao Qin Zhu",
+        "localName": "万代橋親柱",
         "dist": 2479,
         "kind": "Monument / ruines",
         "rank": 8,
-        "wikiTitle": null,
-        "localName": "万代橋親柱"
+        "wikiTitle": null
       },
       {
         "title": "Xing Nan Liao Ji",
+        "localName": "興南寮跡",
         "dist": 2571,
         "kind": "Monument / ruines",
         "rank": 8,
-        "wikiTitle": null,
-        "localName": "興南寮跡"
+        "wikiTitle": null
       },
       {
         "title": "Zhi Dao Zao Nan Zhe Zhui Diao Ta",
+        "localName": "鉄道遭難者追弔塔",
         "dist": 8313,
         "kind": "Monument / ruines",
         "rank": 8,
-        "wikiTitle": null,
-        "localName": "鉄道遭難者追弔塔"
+        "wikiTitle": null
+      },
+      {
+        "title": "Guang Dao Shi Sen Lin Gong Yuankonchiyuu Guan",
+        "localName": "広島市森林公園こんちゅう館",
+        "dist": 8703,
+        "kind": "Parc à thème / zoo",
+        "rank": 7,
+        "wikiTitle": null
       }
     ],
     "majorCities": [],
@@ -592170,7 +592176,128 @@
     "lodgingName": "",
     "thanks": "",
     "thanksTranslations": {},
-    "pois": [],
+    "pois": [
+      {
+        "title": "Petal Garden",
+        "localName": null,
+        "dist": 333,
+        "kind": "Attraction",
+        "rank": 10,
+        "wikiTitle": null
+      },
+      {
+        "title": "Discovery Garden",
+        "localName": null,
+        "dist": 371,
+        "kind": "Attraction",
+        "rank": 10,
+        "wikiTitle": null
+      },
+      {
+        "title": "Terminal 2 Orchid Garden",
+        "localName": null,
+        "dist": 591,
+        "kind": "Attraction",
+        "rank": 10,
+        "wikiTitle": null
+      },
+      {
+        "title": "Jurassic MIle Start/End",
+        "localName": null,
+        "dist": 2767,
+        "kind": "Attraction",
+        "rank": 10,
+        "wikiTitle": null
+      },
+      {
+        "title": "Jurassic Mile",
+        "localName": null,
+        "dist": 2980,
+        "kind": "Attraction",
+        "rank": 10,
+        "wikiTitle": null
+      },
+      {
+        "title": "Jurassic Mile Start/End",
+        "localName": null,
+        "dist": 3657,
+        "kind": "Attraction",
+        "rank": 10,
+        "wikiTitle": null
+      },
+      {
+        "title": "Chek Jawa Wetlands",
+        "localName": null,
+        "dist": 5567,
+        "kind": "Attraction",
+        "rank": 10,
+        "wikiTitle": "Chek Jawa"
+      },
+      {
+        "title": "Former Thai Temple",
+        "localName": null,
+        "dist": 7814,
+        "kind": "Attraction",
+        "rank": 10,
+        "wikiTitle": null
+      },
+      {
+        "title": "Haw Par Beach Villa",
+        "localName": null,
+        "dist": 9607,
+        "kind": "Attraction",
+        "rank": 10,
+        "wikiTitle": null
+      },
+      {
+        "title": "amigos horse riding",
+        "localName": null,
+        "dist": 10953,
+        "kind": "Attraction",
+        "rank": 10,
+        "wikiTitle": null
+      },
+      {
+        "title": "Peranakan Terrace Houses",
+        "localName": null,
+        "dist": 11040,
+        "kind": "Attraction",
+        "rank": 10,
+        "wikiTitle": null
+      },
+      {
+        "title": "Old terraced houses",
+        "localName": null,
+        "dist": 11229,
+        "kind": "Attraction",
+        "rank": 10,
+        "wikiTitle": null
+      },
+      {
+        "title": "Peranakan Terrace houses",
+        "localName": null,
+        "dist": 11255,
+        "kind": "Attraction",
+        "rank": 10,
+        "wikiTitle": null
+      },
+      {
+        "title": "Street of Peranakan shophouses",
+        "localName": null,
+        "dist": 11405,
+        "kind": "Attraction",
+        "rank": 10,
+        "wikiTitle": null
+      },
+      {
+        "title": "Navy Museum",
+        "localName": null,
+        "dist": 5473,
+        "kind": "Musée",
+        "rank": 9,
+        "wikiTitle": null
+      }
+    ],
     "majorCities": [],
     "topRatedPlaces": [
       {

@@ -2260,7 +2260,128 @@
   "highlights": [],
   "tags": [],
   "weather": null,
-  "pois": [],
+  "pois": [
+    {
+      "title": "Petal Garden",
+      "localName": null,
+      "dist": 333,
+      "kind": "Attraction",
+      "rank": 10,
+      "wikiTitle": null
+    },
+    {
+      "title": "Discovery Garden",
+      "localName": null,
+      "dist": 371,
+      "kind": "Attraction",
+      "rank": 10,
+      "wikiTitle": null
+    },
+    {
+      "title": "Terminal 2 Orchid Garden",
+      "localName": null,
+      "dist": 591,
+      "kind": "Attraction",
+      "rank": 10,
+      "wikiTitle": null
+    },
+    {
+      "title": "Jurassic MIle Start/End",
+      "localName": null,
+      "dist": 2767,
+      "kind": "Attraction",
+      "rank": 10,
+      "wikiTitle": null
+    },
+    {
+      "title": "Jurassic Mile",
+      "localName": null,
+      "dist": 2980,
+      "kind": "Attraction",
+      "rank": 10,
+      "wikiTitle": null
+    },
+    {
+      "title": "Jurassic Mile Start/End",
+      "localName": null,
+      "dist": 3657,
+      "kind": "Attraction",
+      "rank": 10,
+      "wikiTitle": null
+    },
+    {
+      "title": "Chek Jawa Wetlands",
+      "localName": null,
+      "dist": 5567,
+      "kind": "Attraction",
+      "rank": 10,
+      "wikiTitle": "Chek Jawa"
+    },
+    {
+      "title": "Former Thai Temple",
+      "localName": null,
+      "dist": 7814,
+      "kind": "Attraction",
+      "rank": 10,
+      "wikiTitle": null
+    },
+    {
+      "title": "Haw Par Beach Villa",
+      "localName": null,
+      "dist": 9607,
+      "kind": "Attraction",
+      "rank": 10,
+      "wikiTitle": null
+    },
+    {
+      "title": "amigos horse riding",
+      "localName": null,
+      "dist": 10953,
+      "kind": "Attraction",
+      "rank": 10,
+      "wikiTitle": null
+    },
+    {
+      "title": "Peranakan Terrace Houses",
+      "localName": null,
+      "dist": 11040,
+      "kind": "Attraction",
+      "rank": 10,
+      "wikiTitle": null
+    },
+    {
+      "title": "Old terraced houses",
+      "localName": null,
+      "dist": 11229,
+      "kind": "Attraction",
+      "rank": 10,
+      "wikiTitle": null
+    },
+    {
+      "title": "Peranakan Terrace houses",
+      "localName": null,
+      "dist": 11255,
+      "kind": "Attraction",
+      "rank": 10,
+      "wikiTitle": null
+    },
+    {
+      "title": "Street of Peranakan shophouses",
+      "localName": null,
+      "dist": 11405,
+      "kind": "Attraction",
+      "rank": 10,
+      "wikiTitle": null
+    },
+    {
+      "title": "Navy Museum",
+      "localName": null,
+      "dist": 5473,
+      "kind": "Musée",
+      "rank": 9,
+      "wikiTitle": null
+    }
+  ],
   "majorCities": [],
   "topRatedPlaces": [
     {

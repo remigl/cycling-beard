@@ -1460,85 +1460,79 @@
   "pois": [
     {
       "title": "Bai Shen Sheno Yan Jiao",
+      "localName": "白神社の岩礁",
       "dist": 1908,
       "kind": "Attraction",
       "rank": 10,
-      "wikiTitle": null,
-      "localName": "白神社の岩礁"
+      "wikiTitle": null
     },
     {
       "title": "Musée d'art contemporain de Hiroshima",
+      "localName": "現代美術館",
       "dist": 1465,
       "kind": "Musée",
       "rank": 9,
       "wikiTitle": "広島市現代美術館"
     },
     {
-      "title": "Lai Shan Yang Shi Ji Zi Liao Guan",
-      "dist": 1773,
-      "kind": "Musée",
-      "rank": 9,
-      "wikiTitle": "頼山陽史跡資料館",
-      "localName": "頼山陽史跡資料館"
-    },
-    {
-      "title": "Guang Dao Shi Shui Dao Zi Liao Guan",
+      "title": "Waterworks Museum",
+      "localName": "広島市水道資料館",
       "dist": 2098,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": null,
-      "localName": "広島市水道資料館"
+      "wikiTitle": null
     },
     {
-      "title": "Guang Dao Shi Jian Kangzukurisenta Jian Kang Ke Xue Guan",
+      "title": "Hiroshima health sciences museum",
+      "localName": "広島市健康づくりセンター健康科学館",
       "dist": 3003,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": null,
-      "localName": "広島市健康づくりセンター健康科学館"
+      "wikiTitle": null
     },
     {
-      "title": "Fu Zhong Ting Li Shi Min Su Zi Liao Guan",
+      "title": "Fuchu Town History and Folklore Museum",
+      "localName": "府中町歴史民俗資料館",
       "dist": 3208,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": null,
-      "localName": "府中町歴史民俗資料館"
+      "wikiTitle": null
     },
     {
-      "title": "Jiang Bo Shan Qi Xiang Guan",
+      "title": "HIroshima City Ebayama Museum of Meteorogy",
+      "localName": "江波山気象館",
       "dist": 5144,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": "広島市江波山気象館",
-      "localName": "江波山気象館"
+      "wikiTitle": "広島市江波山気象館"
     },
     {
-      "title": "Quan Mei Shu Guan",
-      "dist": 7407,
-      "kind": "Musée",
-      "rank": 9,
-      "wikiTitle": null,
-      "localName": "泉美術館"
-    },
-    {
-      "title": "numaji Jiao Tongmiyujiamu(Guang Dao Shi Jiao Tong Ke Xue Guan}",
+      "title": "Hiroshima City Transportation Museum",
+      "localName": "ヌマジ交通ミュージアム（広島市交通科学館｝",
       "dist": 8950,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": "Hiroshima City Transportation Museum",
-      "localName": "ヌマジ交通ミュージアム（広島市交通科学館｝"
+      "wikiTitle": "Hiroshima City Transportation Museum"
     },
     {
       "title": "Bino Li Gong Fang",
+      "localName": "筆の里工房",
       "dist": 11252,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": "筆の里工房",
-      "localName": "筆の里工房"
+      "wikiTitle": "筆の里工房"
+    },
+    {
+      "title": "Mao Fa Bei",
+      "localName": "毛髪碑",
+      "dist": 2024,
+      "kind": "Monument / ruines",
+      "rank": 8,
+      "wikiTitle": null
     },
     {
       "title": "Cénotaphe du mémorial pour les victimes de la bombe",
+      "localName": "原爆死没者慰霊碑",
       "dist": 2084,
       "kind": "Monument / ruines",
       "rank": 8,
@@ -1546,35 +1540,43 @@
     },
     {
       "title": "Ri Ben Fa Song Dian Zhu Shi Hui She Zhong Guo Zhi Dian Yuan Bao Xun Zhi Zhe Wei Ling Bei",
+      "localName": "日本発送電株式会社中国支店 原爆殉職者慰霊碑",
       "dist": 2426,
       "kind": "Monument / ruines",
       "rank": 8,
-      "wikiTitle": null,
-      "localName": "日本発送電株式会社中国支店 原爆殉職者慰霊碑"
+      "wikiTitle": null
     },
     {
       "title": "Wan Dai Qiao Qin Zhu",
+      "localName": "万代橋親柱",
       "dist": 2479,
       "kind": "Monument / ruines",
       "rank": 8,
-      "wikiTitle": null,
-      "localName": "万代橋親柱"
+      "wikiTitle": null
     },
     {
       "title": "Xing Nan Liao Ji",
+      "localName": "興南寮跡",
       "dist": 2571,
       "kind": "Monument / ruines",
       "rank": 8,
-      "wikiTitle": null,
-      "localName": "興南寮跡"
+      "wikiTitle": null
     },
     {
       "title": "Zhi Dao Zao Nan Zhe Zhui Diao Ta",
+      "localName": "鉄道遭難者追弔塔",
       "dist": 8313,
       "kind": "Monument / ruines",
       "rank": 8,
-      "wikiTitle": null,
-      "localName": "鉄道遭難者追弔塔"
+      "wikiTitle": null
+    },
+    {
+      "title": "Guang Dao Shi Sen Lin Gong Yuankonchiyuu Guan",
+      "localName": "広島市森林公園こんちゅう館",
+      "dist": 8703,
+      "kind": "Parc à thème / zoo",
+      "rank": 7,
+      "wikiTitle": null
     }
   ],
   "majorCities": [],

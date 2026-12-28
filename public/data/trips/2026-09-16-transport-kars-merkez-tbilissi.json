@@ -4798,23 +4798,24 @@
   "weather": null,
   "pois": [
     {
-      "title": "kartuli khalkhuri simgherisa da sak'ravebis sakhelmts'ipo muzeumi",
+      "title": "State museum of Georgian folk songs and musical instruments",
+      "localName": "ქართული ხალხური სიმღერისა და საკრავების სახელმწიფო მუზეუმი",
       "dist": 66,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": null,
-      "localName": "ქართული ხალხური სიმღერისა და საკრავების სახელმწიფო მუზეუმი"
+      "wikiTitle": null
     },
     {
-      "title": "tbilisis ist'oriul-etnograpiuli muzeumi",
+      "title": "Tbilisi History Museum",
+      "localName": "თბილისის ისტორიულ-ეთნოგრაფიული მუზეუმი",
       "dist": 155,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": "თბილისის ისტორიულ-ეთნოგრაფიული მუზეუმი",
-      "localName": "თბილისის ისტორიულ-ეთნოგრაფიული მუზეუმი"
+      "wikiTitle": "თბილისის ისტორიულ-ეთნოგრაფიული მუზეუმი"
     },
     {
       "title": "Musée des beaux-arts Shalva Amiranashvili",
+      "localName": "შალვა ამირანაშვილის სახელობის საქართველოს ხელოვნების სახელმწიფო მუზეუმი",
       "dist": 852,
       "kind": "Musée",
       "rank": 9,
@@ -4822,6 +4823,7 @@
     },
     {
       "title": "Musée de l'occupation soviétique",
+      "localName": "საბჭოთა ოკუპაციის მუზეუმი",
       "dist": 955,
       "kind": "Musée",
       "rank": 9,
@@ -4829,90 +4831,91 @@
     },
     {
       "title": "Musée national géorgien",
+      "localName": "საქართველოს ეროვნული მუზეუმი",
       "dist": 985,
       "kind": "Musée",
       "rank": 9,
       "wikiTitle": "საქართველოს ეროვნული მუზეუმი"
     },
     {
-      "title": "lado gudiashvilis sakhelobis galerea",
+      "title": "Lado Gudiashvili gallery (foundation)",
+      "localName": "ლადო გუდიაშვილის სახელობის გალერეა",
       "dist": 1110,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": null,
-      "localName": "ლადო გუდიაშვილის სახელობის გალერეა"
+      "wikiTitle": null
     },
     {
-      "title": "giorgi leonidzis sakhelobis kartuli lit'erat'uris sakhelmts'ipo muzeumi",
+      "title": "Giorgi Leonidze State Museum of Literature",
+      "localName": "გიორგი ლეონიძის სახელობის ქართული ლიტერატურის სახელმწიფო მუზეუმი",
       "dist": 1319,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": "საქართველოს გიორგი ლეონიძის სახელობის ქართული ლიტერატურის სახელმწიფო მუზეუმი",
-      "localName": "გიორგი ლეონიძის სახელობის ქართული ლიტერატურის სახელმწიფო მუზეუმი"
+      "wikiTitle": "საქართველოს გიორგი ლეონიძის სახელობის ქართული ლიტერატურის სახელმწიფო მუზეუმი"
     },
     {
-      "title": "ilia ch'avch'avadzis lit'erat'urul-memorialuri muzeumi",
+      "title": "Ilia Chavchavadze Literary-Memorial Museum",
+      "localName": "ილია ჭავჭავაძის ლიტერატურულ-მემორიალური მუზეუმი",
       "dist": 1573,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": null,
-      "localName": "ილია ჭავჭავაძის ლიტერატურულ-მემორიალური მუზეუმი"
+      "wikiTitle": null
     },
     {
-      "title": "elene akhvledianis sakhl-museumi",
+      "title": "Elene Akhvlediani House Museum",
+      "localName": "ელენე ახვლედიანის სახლ-მუსეუმი",
       "dist": 2322,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": null,
-      "localName": "ელენე ახვლედიანის სახლ-მუსეუმი"
+      "wikiTitle": null
     },
     {
-      "title": "nik'o pirosmanashvilis sakhelmts'ipo muzeumi",
+      "title": "State Museum of Niko Pirosmanashvili",
+      "localName": "ნიკო ფიროსმანაშვილის სახელმწიფო მუზეუმი",
       "dist": 3264,
       "kind": "Musée",
       "rank": 9,
-      "wikiTitle": null,
-      "localName": "ნიკო ფიროსმანაშვილის სახელმწიფო მუზეუმი"
+      "wikiTitle": null
     },
     {
-      "title": "sopik'o ch'iaureli",
+      "title": "Sofiko Chiaureli",
+      "localName": "სოფიკო ჭიაურელი",
       "dist": 141,
       "kind": "Monument / ruines",
       "rank": 8,
-      "wikiTitle": "Памятник Софико Чиаурели",
-      "localName": "სოფიკო ჭიაურელი"
+      "wikiTitle": "Памятник Софико Чиаурели"
     },
     {
-      "title": "aleksandre p'ushk'ini",
+      "title": "Alexander Pushkin",
+      "localName": "ალექსანდრე პუშკინი",
       "dist": 769,
       "kind": "Monument / ruines",
       "rank": 8,
-      "wikiTitle": "ალექსანდრე პუშკინის ბიუსტი თბილისში",
-      "localName": "ალექსანდრე პუშკინი"
+      "wikiTitle": "ალექსანდრე პუშკინის ბიუსტი თბილისში"
     },
     {
-      "title": "nik'oloz baratashvili",
+      "title": "Nikoloz Baratashvili",
+      "localName": "ნიკოლოზ ბარათაშვილი",
       "dist": 816,
       "kind": "Monument / ruines",
       "rank": 8,
-      "wikiTitle": null,
-      "localName": "ნიკოლოზ ბარათაშვილი"
+      "wikiTitle": null
     },
     {
-      "title": "grigol abashidze",
+      "title": "Grigol Abashidze",
+      "localName": "გრიგოლ აბაშიძე",
       "dist": 1012,
       "kind": "Monument / ruines",
       "rank": 8,
-      "wikiTitle": null,
-      "localName": "გრიგოლ აბაშიძე"
+      "wikiTitle": null
     },
     {
-      "title": "300 aragvelis memoriali",
+      "title": "300 Aragveli Memorial",
+      "localName": "300 არაგველის მემორიალი",
       "dist": 1033,
       "kind": "Monument / ruines",
       "rank": 8,
-      "wikiTitle": "სამასი არაგველი",
-      "localName": "300 არაგველის მემორიალი"
+      "wikiTitle": "სამასი არაგველი"
     }
   ],
   "majorCities": [],
