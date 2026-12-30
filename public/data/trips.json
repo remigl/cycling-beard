@@ -534155,7 +534155,7 @@
     "elevationGain": 0,
     "coverImage": "/media/2026-08-23-transport-kocaeli-maltepe/img_5003.webp",
     "thumbnail": "/media/2026-08-23-transport-kocaeli-maltepe/thumb_img_5003.webp",
-    "shortDescription": "",
+    "shortDescription": "Woofing - Bekah, Bianca, Léa, Graham, Mathias, Amr, Ahmed. Australie, Maroc, Russie, Amerique du sud, Allemagne, UK",
     "hasVideo": false,
     "hasGpx": true,
     "mapLat": 40.9490802,
@@ -539645,7 +539645,9 @@
       ]
     ],
     "tags": [],
-    "fullStory": [],
+    "fullStory": [
+      "Woofing - Bekah, Bianca, Léa, Graham, Mathias, Amr, Ahmed. Australie, Maroc, Russie, Amerique du sud, Allemagne, UK"
+    ],
     "photos": [
       {
         "src": "/media/2026-08-23-transport-kocaeli-maltepe/img_5003.webp",
@@ -539676,9 +539678,46 @@
     ],
     "translations": {
       "fr": {
-        "summary": "",
+        "summary": "Woofing - Bekah, Bianca, Léa, Graham, Mathias, Amr, Ahmed. Australie, Maroc, Russie, Amerique du sud, Allemagne, UK",
         "quote": null,
-        "fullStory": []
+        "fullStory": [
+          "Woofing - Bekah, Bianca, Léa, Graham, Mathias, Amr, Ahmed. Australie, Maroc, Russie, Amerique du sud, Allemagne, UK"
+        ]
+      },
+      "en": {
+        "summary": "Woofing - Bekah, Bianca, Léa, Graham, Mathias, Amr, Ahmed. Australie, Maroc, Russie, Amerique du sud, Allemagne, UK",
+        "quote": null,
+        "fullStory": [
+          "Woofing - Bekah, Bianca, Léa, Graham, Mathias, Amr, Ahmed. Australie, Maroc, Russie, Amerique du sud, Allemagne, UK"
+        ]
+      },
+      "es": {
+        "summary": "Woofing - Bekah, Bianca, Léa, Graham, Mathias, Amr, Ahmed. Australie, Maroc, Russie, Amerique du sud, Allemagne, UK",
+        "quote": null,
+        "fullStory": [
+          "Woofing - Bekah, Bianca, Léa, Graham, Mathias, Amr, Ahmed. Australie, Maroc, Russie, Amerique du sud, Allemagne, UK"
+        ]
+      },
+      "it": {
+        "summary": "Woofing - Bekah, Bianca, Léa, Graham, Mathias, Amr, Ahmed. Australie, Maroc, Russie, Amerique du sud, Allemagne, UK",
+        "quote": null,
+        "fullStory": [
+          "Woofing - Bekah, Bianca, Léa, Graham, Mathias, Amr, Ahmed. Australie, Maroc, Russie, Amerique du sud, Allemagne, UK"
+        ]
+      },
+      "de": {
+        "summary": "Woofing - Bekah, Bianca, Léa, Graham, Mathias, Amr, Ahmed. Australie, Maroc, Russie, Amerique du sud, Allemagne, UK",
+        "quote": null,
+        "fullStory": [
+          "Woofing - Bekah, Bianca, Léa, Graham, Mathias, Amr, Ahmed. Australie, Maroc, Russie, Amerique du sud, Allemagne, UK"
+        ]
+      },
+      "nl": {
+        "summary": "Woofing - Bekah, Bianca, Léa, Graham, Mathias, Amr, Ahmed. Australie, Maroc, Russie, Amerique du sud, Allemagne, UK",
+        "quote": null,
+        "fullStory": [
+          "Woofing - Bekah, Bianca, Léa, Graham, Mathias, Amr, Ahmed. Australie, Maroc, Russie, Amerique du sud, Allemagne, UK"
+        ]
       }
     },
     "elevProfile": [],
