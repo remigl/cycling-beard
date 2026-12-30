@@ -6,3 +6,9 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# Caches de synchronisation : jamais versionnés ni servis par Vite.
+.sync-cache/
+.sync-cache-encrypted/
+/public/data/sync-cache.json
+/public/data/api-cache.json
