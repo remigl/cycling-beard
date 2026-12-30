@@ -104,6 +104,7 @@ jobs:
           # Uniquement les fichiers produits par le sync (jamais node_modules, etc.)
           test ! -e public/data/sync-cache.json
           test ! -e public/data/api-cache.json
+          test ! -e public/data/.sync-cache.json
           git add -A public/
 
           # Rien a commit ? on s'arrete proprement.
@@ -130,7 +131,8 @@ jobs:
           for i in 1 2 3 4 5; do
             if git pull --rebase -X theirs origin main && \
                test ! -e public/data/sync-cache.json && \
-               test ! -e public/data/api-cache.json && git push; then
+               test ! -e public/data/api-cache.json && \
+               test ! -e public/data/.sync-cache.json && git push; then
               echo "Push OK (tentative $i)"
               exit 0
             fi

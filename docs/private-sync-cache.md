@@ -28,6 +28,7 @@ mv public/data/api-cache.json .sync-cache/
 mv public/data/sync-cache.json .sync-cache/
 ```
 
+L’ancien fichier public caché `public/data/.sync-cache.json` n’est plus utilisé et doit également rester absent.
 Le build Vite refuse de démarrer si ces fichiers réapparaissent dans `public/data/`.
 La suppression du dépôt courant n'efface pas les commits Git ni les anciens logs Actions.
 Cette mise à jour ne modifie ni l'historique, ni les permissions Drive, ni les paramètres du dépôt.

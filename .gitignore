@@ -12,3 +12,4 @@ coverage/
 .sync-cache-encrypted/
 /public/data/sync-cache.json
 /public/data/api-cache.json
+/public/data/.sync-cache.json

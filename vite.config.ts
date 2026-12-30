@@ -5,7 +5,7 @@ import {existsSync} from 'node:fs';
 import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
-  for (const name of ['sync-cache.json', 'api-cache.json']) {
+  for (const name of ['sync-cache.json', 'api-cache.json', '.sync-cache.json']) {
     if (existsSync(path.resolve(__dirname, 'public', 'data', name))) {
       throw new Error(`Déplacer ${name} vers .sync-cache/ avant de lancer Vite.`);
     }
