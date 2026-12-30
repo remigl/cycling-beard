@@ -9,9 +9,13 @@ Le format authentifie aussi le nom de chaque fichier; un cache invalide bloque l
 
 ## Mise en service
 
-Une fois ce changement fusionné, lancer manuellement **Sync Drive** sur main avec
-`migrate_legacy_cache` une seule fois. Cette option importe le dernier instantané historique
-connu en local dans le runner, puis le sync normal conserve son état et chiffre les caches.
+Le squash merge ajoutant le marqueur `.github/private-cache-migration-v1` sur main
+lance automatiquement la migration unique. Le workflow vérifie que le marqueur vient d'être ajouté.
+Ne pas modifier ou supprimer ce marqueur : les mises à jour normales des données ne déclenchent pas ce workflow supplémentaire.
+Si GitHub n'a pas démarré la migration automatiquement ou si elle a échoué avant sauvegarde,
+lancer manuellement **Sync Drive** sur main avec `migrate_legacy_cache` une seule fois.
+La migration importe le dernier instantané historique connu en local dans le runner,
+puis le sync normal conserve son état et chiffre les caches.
 Ne pas cocher `force_resync` pour cette migration. Ne pas lancer deux workflows en parallèle.
 Les exécutions suivantes restaurent la dernière version chiffrée, et l'enregistrent
 sous une nouvelle clé par exécution. Le cache GitHub n'est pas garanti permanent : si

@@ -1,6 +1,10 @@
 name: Sync Drive
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/private-cache-migration-v1'
   schedule:
     # Une fois par jour (04:17 heure de Paris en hiver)
     - cron: "17 3 * * *"
@@ -36,6 +40,19 @@ jobs:
       - uses: actions/checkout@v4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 2
+
+      - name: Validate one-time migration trigger
+        if: github.event_name == 'push'
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+          AFTER_SHA: ${{ github.sha }}
+        run: |
+          # Only a single-parent squash merge adding the marker can migrate.
+          test "$(git rev-parse HEAD)" = "$AFTER_SHA"
+          test "$(git rev-parse HEAD^)" = "$BEFORE_SHA"
+          test "$(git rev-list --parents -n 1 HEAD | wc -w)" -eq 2
+          git diff --diff-filter=A --name-only "$BEFORE_SHA" "$AFTER_SHA" -- .github/private-cache-migration-v1 | grep -Fxq '.github/private-cache-migration-v1'
 
       - uses: actions/setup-node@v4
         with:
@@ -53,7 +70,7 @@ jobs:
       - name: Prepare private cache
         env:
           CACHE_ENCRYPTION_SECRET: ${{ secrets.GOOGLE_OAUTH_REFRESH_TOKEN }}
-          MIGRATE_LEGACY_CACHE: ${{ inputs.migrate_legacy_cache && '1' || '0' }}
+          MIGRATE_LEGACY_CACHE: ${{ (github.event_name == 'push' || inputs.migrate_legacy_cache) && '1' || '0' }}
           FORCE_RESYNC: ${{ inputs.force_resync && '1' || '0' }}
         run: |
           umask 077
