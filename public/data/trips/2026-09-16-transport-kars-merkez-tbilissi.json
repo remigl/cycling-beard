@@ -1,14 +1,19 @@
 {
   "slug": "2026-09-16-transport-kars-merkez-tbilissi",
   "date": "2026-09-16",
-  "title": "Kars Merkez → Tbilissi",
+  "startCity": "Ankara",
+  "endCity": "Tbilissi",
+  "title": "Ankara → Tbilissi",
+  "location": "Ankara → Tbilissi",
+  "manualPlaceNames": {
+    "startCity": true,
+    "endCity": true,
+    "location": true
+  },
   "day": "Jour 113",
-  "location": "Kars Merkez → Tbilissi",
   "country": "Géorgie",
   "countryCode": "GE",
   "region": "Région de l'Anatolie centrale",
-  "startCity": "Altındağ",
-  "endCity": "Tbilissi",
   "distanceKm": 1519.2,
   "elevationGain": 0,
   "type": "transport",

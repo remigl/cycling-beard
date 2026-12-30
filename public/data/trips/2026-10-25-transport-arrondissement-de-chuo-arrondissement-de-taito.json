@@ -1,14 +1,19 @@
 {
   "slug": "2026-10-25-transport-arrondissement-de-chuo-arrondissement-de-taito",
   "date": "2026-10-25",
-  "title": "Arrondissement De Chuo → Arrondissement De Taito",
+  "startCity": "Hiroshima",
+  "endCity": "Tokyo",
+  "title": "Hiroshima → Tokyo",
+  "location": "Hiroshima → Tokyo",
+  "manualPlaceNames": {
+    "startCity": true,
+    "endCity": true,
+    "location": true
+  },
   "day": "Jour 152",
-  "location": "Arrondissement De Chuo → Arrondissement De Taito",
   "country": "Japon",
   "countryCode": "JP",
   "region": "Préfecture de Hiroshima",
-  "startCity": "Hiroshima",
-  "endCity": "Arrondissement de Taitō",
   "distanceKm": 788.3,
   "elevationGain": 0,
   "type": "transport",

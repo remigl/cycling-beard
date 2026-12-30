@@ -1,14 +1,19 @@
 {
   "slug": "2026-10-02-transport-chenghua-nan-an",
   "date": "2026-10-02",
-  "title": "Chenghua → Nan An",
+  "startCity": "Chengdu",
+  "endCity": "Chongqing",
+  "title": "Chengdu → Chongqing",
+  "location": "Chengdu → Chongqing",
+  "manualPlaceNames": {
+    "startCity": true,
+    "endCity": true,
+    "location": true
+  },
   "day": "Jour 129",
-  "location": "Chenghua → Nan An",
   "country": "Chine",
   "countryCode": "CN",
   "region": "Chongqing",
-  "startCity": "Qingyang",
-  "endCity": "Nan'an",
   "distanceKm": 416.1,
   "elevationGain": 0,
   "type": "transport",

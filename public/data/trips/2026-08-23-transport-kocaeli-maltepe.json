@@ -1,14 +1,19 @@
 {
   "slug": "2026-08-23-transport-kocaeli-maltepe",
   "date": "2026-08-23",
-  "title": "Kocaeli → Maltepe",
+  "startCity": "Istanbul",
+  "endCity": "Izmit",
+  "title": "Istanbul → Izmit",
+  "location": "Istanbul → Izmit",
+  "manualPlaceNames": {
+    "startCity": true,
+    "endCity": true,
+    "location": true
+  },
   "day": "Jour 89",
-  "location": "Kocaeli → Maltepe",
   "country": "Turquie",
   "countryCode": "TR",
   "region": "Région de Marmara",
-  "startCity": "Eyüpsultan",
-  "endCity": "Maltepe",
   "distanceKm": 1080.7,
   "elevationGain": 0,
   "type": "transport",

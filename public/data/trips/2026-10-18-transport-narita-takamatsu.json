@@ -1,14 +1,19 @@
 {
   "slug": "2026-10-18-transport-narita-takamatsu",
   "date": "2026-10-18",
-  "title": "Narita → Takamatsu",
+  "startCity": "Tokyo",
+  "endCity": "Takamatsu",
+  "title": "Tokyo → Takamatsu",
+  "location": "Tokyo → Takamatsu",
+  "manualPlaceNames": {
+    "startCity": true,
+    "endCity": true,
+    "location": true
+  },
   "day": "Jour 145",
-  "location": "Narita → Takamatsu",
   "country": "Japon",
   "countryCode": "JP",
   "region": "Préfecture de Kagawa",
-  "startCity": "Arrondissement de Chūō",
-  "endCity": "Takamatsu",
   "distanceKm": 710.2,
   "elevationGain": 0,
   "type": "transport",

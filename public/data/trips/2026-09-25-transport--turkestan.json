@@ -1,14 +1,19 @@
 {
   "slug": "2026-09-25-transport--turkestan",
   "date": "2026-09-25",
-  "title": " → Turkestan",
+  "startCity": "Aktaou",
+  "endCity": "Turkestan",
+  "title": "Aktaou → Turkestan",
+  "location": "Aktaou → Turkestan",
+  "manualPlaceNames": {
+    "startCity": true,
+    "endCity": true,
+    "location": true
+  },
   "day": "Jour 122",
-  "location": " → Turkestan",
   "country": "Kazakhstan",
   "countryCode": "KZ",
   "region": "Oblys du Turkestan",
-  "startCity": "Aktaou",
-  "endCity": "Turkestan",
   "distanceKm": 1646.8,
   "elevationGain": 0,
   "type": "transport",

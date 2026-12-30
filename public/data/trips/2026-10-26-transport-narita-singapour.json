@@ -1,14 +1,19 @@
 {
   "slug": "2026-10-26-transport-narita-singapour",
   "date": "2026-10-26",
-  "title": "Narita → Singapour",
+  "startCity": "Tokyo",
+  "endCity": "Singapour",
+  "title": "Tokyo → Singapour",
+  "location": "Tokyo → Singapour",
+  "manualPlaceNames": {
+    "startCity": true,
+    "endCity": true,
+    "location": true
+  },
   "day": "Jour 153",
-  "location": "Narita → Singapour",
   "country": "Singapour",
   "countryCode": "SG",
   "region": null,
-  "startCity": "Arrondissement de Taitō",
-  "endCity": "Singapour",
   "distanceKm": 5501.7,
   "elevationGain": 0,
   "type": "transport",

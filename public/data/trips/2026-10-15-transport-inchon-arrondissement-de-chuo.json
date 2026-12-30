@@ -1,14 +1,19 @@
 {
   "slug": "2026-10-15-transport-inchon-arrondissement-de-chuo",
   "date": "2026-10-15",
-  "title": "Inchon → Arrondissement De Chuo",
+  "startCity": "Séoul",
+  "endCity": "Tokyo",
+  "title": "Séoul → Tokyo",
+  "location": "Séoul → Tokyo",
+  "manualPlaceNames": {
+    "startCity": true,
+    "endCity": true,
+    "location": true
+  },
   "day": "Jour 142",
-  "location": "Inchon → Arrondissement De Chuo",
   "country": "Japon",
   "countryCode": "JP",
   "region": null,
-  "startCity": "Séoul",
-  "endCity": "Arrondissement de Chūō",
   "distanceKm": 1717.2,
   "elevationGain": 0,
   "type": "transport",

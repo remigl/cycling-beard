@@ -1,14 +1,19 @@
 {
   "slug": "2026-09-29-transport-almaty-qingyang",
   "date": "2026-09-29",
-  "title": "Almaty → Qingyang",
+  "startCity": "Almaty",
+  "endCity": "Chengdu",
+  "title": "Almaty → Chengdu",
+  "location": "Almaty → Chengdu",
+  "manualPlaceNames": {
+    "startCity": true,
+    "endCity": true,
+    "location": true
+  },
   "day": "Jour 126",
-  "location": "Almaty → Qingyang",
   "country": "Chine",
   "countryCode": "CN",
   "region": "Sichuan",
-  "startCity": "Almaty",
-  "endCity": "Qingyang",
   "distanceKm": 3282.3,
   "elevationGain": 0,
   "type": "transport",

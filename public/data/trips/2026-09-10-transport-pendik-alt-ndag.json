@@ -1,14 +1,19 @@
 {
   "slug": "2026-09-10-transport-pendik-alt-ndag",
   "date": "2026-09-10",
-  "title": "Pendik → Alt Ndag",
+  "startCity": "Istanbul",
+  "endCity": "Ankara",
+  "title": "Istanbul → Ankara",
+  "location": "Istanbul → Ankara",
+  "manualPlaceNames": {
+    "startCity": true,
+    "endCity": true,
+    "location": true
+  },
   "day": "Jour 107",
-  "location": "Pendik → Alt Ndag",
   "country": "Turquie",
   "countryCode": "TR",
   "region": "Région de l'Anatolie centrale",
-  "startCity": "Maltepe",
-  "endCity": "Altındağ",
   "distanceKm": 1601.5,
   "elevationGain": 0,
   "type": "transport",

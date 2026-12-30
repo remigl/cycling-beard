@@ -1,14 +1,19 @@
 {
   "slug": "2026-10-07-transport-dongbao-district-de-jiang-an",
   "date": "2026-10-07",
-  "title": "Dongbao → District De Jiang An",
+  "startCity": "Zhangjiajie",
+  "endCity": "Wuhan",
+  "title": "Zhangjiajie → Wuhan",
+  "location": "Zhangjiajie → Wuhan",
+  "manualPlaceNames": {
+    "startCity": true,
+    "endCity": true,
+    "location": true
+  },
   "day": "Jour 134",
-  "location": "Dongbao → District De Jiang An",
   "country": "Chine",
   "countryCode": "CN",
   "region": "Hubei",
-  "startCity": "Zhangjiajie",
-  "endCity": "District de Jiang'an",
   "distanceKm": 805,
   "elevationGain": 0,
   "type": "transport",

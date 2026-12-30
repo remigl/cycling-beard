@@ -1,14 +1,19 @@
 {
   "slug": "2026-10-08-transport-district-de-hongshan-xicheng",
   "date": "2026-10-08",
-  "title": "District De Hongshan → Xicheng",
+  "startCity": "Wuhan",
+  "endCity": "Beijing",
+  "title": "Wuhan → Beijing",
+  "location": "Wuhan → Beijing",
+  "manualPlaceNames": {
+    "startCity": true,
+    "endCity": true,
+    "location": true
+  },
   "day": "Jour 135",
-  "location": "District De Hongshan → Xicheng",
   "country": "Chine",
   "countryCode": "CN",
   "region": "Hubei",
-  "startCity": "District de Jiang'an",
-  "endCity": "Xicheng",
   "distanceKm": 1428.2,
   "elevationGain": 0,
   "type": "transport",

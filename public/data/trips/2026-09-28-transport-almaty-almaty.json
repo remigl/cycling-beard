@@ -1,14 +1,19 @@
 {
   "slug": "2026-09-28-transport-almaty-almaty",
   "date": "2026-09-28",
-  "title": "Almaty → Almaty",
+  "startCity": "Shymkent",
+  "endCity": "Almaty",
+  "title": "Shymkent → Almaty",
+  "location": "Shymkent → Almaty",
+  "manualPlaceNames": {
+    "startCity": true,
+    "endCity": true,
+    "location": true
+  },
   "day": "Jour 125",
-  "location": "Almaty → Almaty",
   "country": "Kazakhstan",
   "countryCode": "KZ",
   "region": null,
-  "startCity": "Chimkent",
-  "endCity": "Almaty",
   "distanceKm": 676.7,
   "elevationGain": 0,
   "type": "transport",

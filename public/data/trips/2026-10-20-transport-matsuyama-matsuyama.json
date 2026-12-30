@@ -1,14 +1,19 @@
 {
   "slug": "2026-10-20-transport-matsuyama-matsuyama",
   "date": "2026-10-20",
-  "title": "Matsuyama → Matsuyama",
+  "startCity": "Takamatsu",
+  "endCity": "Matsuyama",
+  "title": "Takamatsu → Matsuyama",
+  "location": "Takamatsu → Matsuyama",
+  "manualPlaceNames": {
+    "startCity": true,
+    "endCity": false,
+    "location": true
+  },
   "day": "Jour 147",
-  "location": "Matsuyama → Matsuyama",
   "country": "Japon",
   "countryCode": "JP",
   "region": "Préfecture d'Ehime",
-  "startCity": "Takamatsu",
-  "endCity": "Matsuyama",
   "distanceKm": 199.9,
   "elevationGain": 0,
   "type": "transport",

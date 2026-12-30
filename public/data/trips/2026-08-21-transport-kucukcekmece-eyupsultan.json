@@ -1,14 +1,19 @@
 {
   "slug": "2026-08-21-transport-kucukcekmece-eyupsultan",
   "date": "2026-08-21",
-  "title": "Kucukcekmece → Eyupsultan",
+  "startCity": "Sofia",
+  "endCity": "Istanbul",
+  "title": "Sofia → Istanbul",
+  "location": "Sofia → Istanbul",
+  "manualPlaceNames": {
+    "startCity": true,
+    "endCity": true,
+    "location": true
+  },
   "day": "Jour 87",
-  "location": "Kucukcekmece → Eyupsultan",
   "country": "Turquie",
   "countryCode": "TR",
   "region": "Région de Marmara",
-  "startCity": "Sofia",
-  "endCity": "Eyüpsultan",
   "distanceKm": 588.8,
   "elevationGain": 0,
   "type": "transport",

@@ -1,14 +1,19 @@
 {
   "slug": "2026-10-12-transport-shunyi-seoul",
   "date": "2026-10-12",
-  "title": "Shunyi → Seoul",
+  "startCity": "Beijing",
+  "endCity": "Séoul",
+  "title": "Beijing → Séoul",
+  "location": "Beijing → Séoul",
+  "manualPlaceNames": {
+    "startCity": true,
+    "endCity": true,
+    "location": true
+  },
   "day": "Jour 139",
-  "location": "Shunyi → Seoul",
   "country": "Corée du Sud",
   "countryCode": "KR",
   "region": null,
-  "startCity": "Xicheng",
-  "endCity": "Séoul",
   "distanceKm": 1102.4,
   "elevationGain": 0,
   "type": "transport",

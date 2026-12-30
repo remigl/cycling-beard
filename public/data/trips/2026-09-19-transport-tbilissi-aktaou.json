@@ -1,14 +1,19 @@
 {
   "slug": "2026-09-19-transport-tbilissi-aktaou",
   "date": "2026-09-19",
-  "title": "Tbilissi → Aktaou",
+  "startCity": "Aktaou",
+  "endCity": "Bozzhira",
+  "title": "Aktaou → Bozzhira",
+  "location": "Aktaou → Bozzhira",
+  "manualPlaceNames": {
+    "startCity": true,
+    "endCity": true,
+    "location": true
+  },
   "day": "Jour 116",
-  "location": "Tbilissi → Aktaou",
   "country": "Kazakhstan",
   "countryCode": "KZ",
   "region": "Oblys de Manguistaou",
-  "startCity": "Tbilissi",
-  "endCity": "Aktaou",
   "distanceKm": 1667.3,
   "elevationGain": 0,
   "type": "transport",

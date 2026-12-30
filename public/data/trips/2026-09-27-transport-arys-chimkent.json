@@ -1,14 +1,19 @@
 {
   "slug": "2026-09-27-transport-arys-chimkent",
   "date": "2026-09-27",
-  "title": "Arys → Chimkent",
+  "startCity": "Turkestan",
+  "endCity": "Shymkent",
+  "title": "Turkestan → Shymkent",
+  "location": "Turkestan → Shymkent",
+  "manualPlaceNames": {
+    "startCity": true,
+    "endCity": true,
+    "location": true
+  },
   "day": "Jour 124",
-  "location": "Arys → Chimkent",
   "country": "Kazakhstan",
   "countryCode": "KZ",
   "region": "Oblys du Turkestan",
-  "startCity": "Turkestan",
-  "endCity": "Chimkent",
   "distanceKm": 206.8,
   "elevationGain": 0,
   "type": "transport",

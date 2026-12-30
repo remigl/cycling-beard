@@ -1,14 +1,19 @@
 {
   "slug": "2026-10-05-transport-zhangjiajie-zhangjiajie",
   "date": "2026-10-05",
-  "title": "Zhangjiajie → Zhangjiajie",
+  "startCity": "Chongqing",
+  "endCity": "Zhangjiajie",
+  "title": "Chongqing → Zhangjiajie",
+  "location": "Chongqing → Zhangjiajie",
+  "manualPlaceNames": {
+    "startCity": true,
+    "endCity": true,
+    "location": true
+  },
   "day": "Jour 132",
-  "location": "Zhangjiajie → Zhangjiajie",
   "country": "Chine",
   "countryCode": "CN",
   "region": "Hunan",
-  "startCity": "Nan'an",
-  "endCity": "Zhangjiajie",
   "distanceKm": 568.6,
   "elevationGain": 0,
   "type": "transport",

@@ -1,14 +1,19 @@
 {
   "slug": "2026-08-19-transport--sofia",
   "date": "2026-08-19",
-  "title": " → Sofia",
+  "startCity": "Belgrade",
+  "endCity": "Sofia",
+  "title": "Belgrade → Sofia",
+  "location": "Belgrade → Sofia",
+  "manualPlaceNames": {
+    "startCity": true,
+    "endCity": true,
+    "location": true
+  },
   "day": "Jour 85",
-  "location": " → Sofia",
   "country": "Bulgarie",
   "countryCode": "BG",
   "region": "Oblast de Sofia-ville",
-  "startCity": "Mikhajlovats",
-  "endCity": "Sofia",
   "distanceKm": 331.2,
   "elevationGain": 0,
   "type": "transport",
