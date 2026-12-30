@@ -83,6 +83,7 @@ export default function JourneyView({ trips, t, lang }: JourneyViewProps) {
   const [selectedCountry, setSelectedCountry] = useState<string>("all");
   const [selectedRegion, setSelectedRegion] = useState<string>("all");
   const [searchQuery, setSearchQuery] = useState<string>("");
+  const [sortOrder, setSortOrder] = useState<"desc" | "asc">("desc");
   const [lightbox, setLightbox] = useState<{ photos: { src: string; alt: string; lat?: number; lng?: number }[]; index: number } | null>(null);
 
   // ── Zoom photo (double-tap + pincement) ──────────────────────────────────
@@ -338,7 +339,12 @@ export default function JourneyView({ trips, t, lang }: JourneyViewProps) {
       trip.country.toLowerCase().includes(searchQuery.toLowerCase()) ||
       trip.shortDescription.toLowerCase().includes(searchQuery.toLowerCase())
     )
-    .reverse();
+    .sort((a, b) => {
+      // Les étapes sans date restent en fin de liste dans les deux sens.
+      // À date égale, le tri stable conserve l'ordre des données.
+      if (!a.date || !b.date) return Number(!a.date) - Number(!b.date);
+      return sortOrder === "asc" ? a.date.localeCompare(b.date) : b.date.localeCompare(a.date);
+    });
 
   return (
     <div className="w-full min-h-screen pt-20 pb-20 px-4 md:px-14 text-text-on">
@@ -607,12 +613,25 @@ export default function JourneyView({ trips, t, lang }: JourneyViewProps) {
         )}
 
         {/* En-tête de résultats : rend explicite que les étapes sont listées en dessous */}
-        <div className="mb-6 flex items-baseline gap-2 border-b border-text-on/10 pb-3">
-          <span className="font-display font-bold text-lg text-text-on">{filtered.length}</span>
-          <span className="font-mono text-[10px] uppercase tracking-wider text-text-dim">
-            {filtered.length > 1 ? t("journey.stages") : t("journey.stage")}
-            {selectedRegion !== "all" ? ` · ${regionLabel(selectedRegion)}` : selectedCountry !== "all" ? ` · ${passageLabel(selectedCountry)}` : ""}
-          </span>
+        <div className="mb-6 flex flex-wrap items-center justify-between gap-3 border-b border-text-on/10 pb-3">
+          <div className="flex items-baseline gap-2">
+            <span className="font-display font-bold text-lg text-text-on">{filtered.length}</span>
+            <span className="font-mono text-[10px] uppercase tracking-wider text-text-dim">
+              {filtered.length > 1 ? t("journey.stages") : t("journey.stage")}
+              {selectedRegion !== "all" ? ` · ${regionLabel(selectedRegion)}` : selectedCountry !== "all" ? ` · ${passageLabel(selectedCountry)}` : ""}
+            </span>
+          </div>
+          <label className="flex items-center gap-2 text-xs text-text-dim">
+            {t("journey.sort")}
+            <select
+              value={sortOrder}
+              onChange={e => setSortOrder(e.target.value === "asc" ? "asc" : "desc")}
+              className="bg-surface-card border border-text-on/15 rounded-md px-3 py-2 text-xs text-text-on cursor-pointer focus:outline-none focus:border-brand-sand"
+            >
+              <option value="desc">{t("journey.sort_newest")}</option>
+              <option value="asc">{t("journey.sort_oldest")}</option>
+            </select>
+          </label>
         </div>
 
         {/* TIMELINE */}
