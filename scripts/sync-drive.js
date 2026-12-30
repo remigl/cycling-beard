@@ -26,6 +26,7 @@ import exifrPkg from "exifr";
 const exifParse = exifrPkg.parse;
 import tzLookup from "tz-lookup";
 import GpxParser from "gpxparser";
+import { parseNoteSections, resolveStageNames } from "./stage-names.js";
 
 // ─── Config ──────────────────────────────────────────────────────────────────
 
@@ -359,7 +360,7 @@ async function enrichStage(stage) {
   stage.topRatedPlaces = stage.topRatedPlaces.map(p => !isNonLatin(p.title) ? p : { ...p, title: readable(p.title).name, localName: p.title });
   stage.majorCities = stage.majorCities.map(c => readable(c).name);
   for (const f of ["region", "startCity", "endCity", "location"]) {
-    if (isNonLatin(stage[f])) stage[f] = readable(stage[f]).name;
+    if (!stage.manualPlaceNames?.[f] && isNonLatin(stage[f])) stage[f] = readable(stage[f]).name;
   }
   stage.enrichVersion = ENRICH_VERSION;
   return pending;
@@ -1547,10 +1548,11 @@ function mergeGpxFiles(gpxContents) {
 
 // ─── Notes Google Doc ─────────────────────────────────────────────────────────
 // Le fichier de notes est un GOOGLE DOC (éditable depuis l'app Drive sur mobile),
-// nommé "notes", avec 3 sections repérées par leurs titres.
+// nommé "notes", avec deux noms facultatifs et trois sections.
 const NOTES_DOC_NAME = "notes";
 let docsClient = null; // client Google Docs partagé, initialisé dans main()
 const NOTES_TEMPLATE =
+  "Départ :\nArrivée :\n\n" +
   "Description\n\n\n" +
   "Hébergement\n\n\n" +
   "Remerciements\n\n";
@@ -1646,32 +1648,7 @@ function lodgingNameFromUrl(url) {
 }
 
 async function parseNotesDoc(text) {
-  const clean = (text || "").replace(/\r/g, "");
-  const sections = { description: "", lodging: "", thanks: "" };
-  // Les titres acceptent un ":" final optionnel ET du contenu sur la même ligne
-  // (ex : "Hébergement : https://..."). Le contenu après le titre est conservé.
-  const map = [
-    ["description", /^\s*description\s*:?\s*(.*)$/i],
-    ["lodging", /^\s*(?:h[ée]bergement|logement|camping)\s*:?\s*(.*)$/i],
-    ["thanks", /^\s*(?:remerciements?|merci)\s*:?\s*(.*)$/i],
-  ];
-  let current = null;
-  for (const line of clean.split("\n")) {
-    let matched = false;
-    for (const [key, re] of map) {
-      const m = line.match(re);
-      if (m) {
-        current = key;
-        // Si du texte suit le titre sur la même ligne, on le garde.
-        const inline = (m[1] || "").trim();
-        if (inline) sections[current] += inline + "\n";
-        matched = true;
-        break;
-      }
-    }
-    if (matched) continue;
-    if (current) sections[current] += line + "\n";
-  }
+  const sections = parseNoteSections(text);
   const lodgingRaw = sections.lodging.trim();
   // L'hébergement est censé être une URL : on extrait l'URL, on déplie si c'est
   // un lien court, puis on en déduit un nom lisible.
@@ -1685,6 +1662,8 @@ async function parseNotesDoc(text) {
   }
   return {
     description: sections.description.trim(),
+    startOverride: sections.startOverride,
+    endOverride: sections.endOverride,
     lodgingUrl,
     lodgingName,
     thanks: sections.thanks.trim(),
@@ -1833,7 +1812,7 @@ async function syncFolder(drive, folder, cache, force) {
 
   // ── Notes Google Doc : crée le Doc pré-structuré s'il manque, sinon le lit ──
   let docCreatedOrChanged = false;
-  let docNotes = { description: "", lodgingUrl: "", lodgingName: "", thanks: "" };
+  let docNotes = { description: "", lodgingUrl: "", lodgingName: "", thanks: "", startOverride: "", endOverride: "" };
   try {
     let doc = await findNotesDoc(drive, folder.id);
     if (!doc) {
@@ -1855,7 +1834,7 @@ async function syncFolder(drive, folder, cache, force) {
         }
       }
       docNotes = await parseNotesDoc(text);
-      const filled = docNotes.description || docNotes.lodgingUrl || docNotes.thanks;
+      const filled = docNotes.description || docNotes.lodgingUrl || docNotes.thanks || docNotes.startOverride || docNotes.endOverride;
       console.log(filled ? `  📝 Notes lues depuis le Google Doc` : `  📝 Google Doc "notes" encore vide`);
     }
   } catch (e) {
@@ -2121,18 +2100,18 @@ async function syncFolder(drive, folder, cache, force) {
   // Traductions, POI, villes, lieux notés, spécialités : faits APRÈS la
   // construction de l'étape, par enrichStage() (cache par élément).
 
+  // Noms manuels du Doc : uniquement des libellés, jamais les coordonnées ou le slug.
+  const stageNames = resolveStageNames({ startCity, endCity, titleRaw, noteTitle: notes.title, noteLocation: notes.location, startOverride: docNotes.startOverride, endOverride: docNotes.endOverride });
+
   // ── Build stage JSON ──
   const stage = {
     slug,
     date,
-    title: notes.title || titleRaw,
+    ...stageNames,
     day: `Jour ${computeDayNumber(date)}`,
-    location: notes.location || titleRaw,
     country: geoCountry || detectCountry(slug, region),
     countryCode: geoCountryCode || null,
     region: region || null,
-    startCity: startCity || null,
-    endCity: endCity || null,
     distanceKm: gpxStats.distanceKm,
     // Le dénivelé n'a de sens qu'à vélo (en bus/avion/bateau c'est du bruit GPS)
     elevationGain: isBike ? gpxStats.elevationGain : 0,
