@@ -37,6 +37,7 @@ const DATA_DIR = path.join(PUBLIC_DIR, "data");
 const TRIPS_DIR = path.join(DATA_DIR, "trips");
 const MEDIA_DIR = path.join(PUBLIC_DIR, "media");
 const GPX_DIR = path.join(PUBLIC_DIR, "gpx");
+const CACHE_DIR = path.resolve(".sync-cache");
 
 // ─── Cache persistant des appels API (un résultat = une entrée) ───────────────
 // Chaque appel externe (traduction d'UN texte dans UNE langue, géocodage d'UN
@@ -48,7 +49,7 @@ const GPX_DIR = path.join(PUBLIC_DIR, "gpx");
 //   absent → appel normal.
 // Un échec ne touche donc QUE l'élément concerné : le reste est conservé.
 // Les appels identiques pendant un même sync sont dédoublonnés (une requête).
-const API_CACHE_PATH = path.join(DATA_DIR, "api-cache.json");
+const API_CACHE_PATH = path.join(CACHE_DIR, "api-cache.json");
 const API_CACHE_VERSION = 1;
 const RETRY_BASE_MS = 5 * 3600 * 1000;
 const RETRY_MAX_MS = 3 * 24 * 3600 * 1000;
@@ -64,8 +65,8 @@ function loadApiCache() {
 }
 function saveApiCache() {
   try {
-    fs.mkdirSync(DATA_DIR, { recursive: true });
-    fs.writeFileSync(API_CACHE_PATH, JSON.stringify(apiCache));
+    fs.mkdirSync(CACHE_DIR, { recursive: true, mode: 0o700 });
+    fs.writeFileSync(API_CACHE_PATH, JSON.stringify(apiCache), { mode: 0o600 });
   } catch (e) { console.log(`  ⚠️  Cache API non sauvegardé (${e.message})`); }
 }
 const hashKey = (v) => crypto.createHash("sha1").update(typeof v === "string" ? v : JSON.stringify(v)).digest("hex").slice(0, 16);
@@ -1823,9 +1824,7 @@ async function syncFolder(drive, folder, cache, force) {
   // Diagnostic : pourquoi cette étape se resync-t-elle ?
   if (cached) {
     if (cached.fingerprint !== fingerprint) {
-      console.log(`  🔍 Empreinte différente :`);
-      console.log(`     ancienne : ${cached.fingerprint}`);
-      console.log(`     nouvelle : ${fingerprint}`);
+      console.log("  🔍 Empreinte différente");
     } else if (!cached.stage) console.log(`  🔍 Cache sans 'stage' → resync`);
     else if (!fs.existsSync(stageJsonPath)) console.log(`  🔍 JSON absent du disque → resync`);
   } else {
@@ -2381,6 +2380,7 @@ async function main() {
 
   // Setup dirs
   [DATA_DIR, TRIPS_DIR, MEDIA_DIR, GPX_DIR].forEach(d => fs.mkdirSync(d, { recursive: true }));
+  fs.mkdirSync(CACHE_DIR, { recursive: true, mode: 0o700 });
 
   const auth = getAuthClient();
   const drive = google.drive({ version: "v3", auth });
@@ -2409,7 +2409,7 @@ async function main() {
   }
 
   // ── Cache de sync incrémental ──
-  const CACHE_PATH = path.join(DATA_DIR, "sync-cache.json");
+  const CACHE_PATH = path.join(CACHE_DIR, "sync-cache.json");
   const cache = loadSyncCache(CACHE_PATH);
   // Force un resync complet si la variable d'env FORCE_RESYNC=1 est passée
   // (utile pour un "vider le cache" manuel depuis GitHub Actions).
@@ -2466,8 +2466,8 @@ async function main() {
     }
   }
 
-  // Sauvegarde le cache (versionne dans le repo via le commit du workflow)
-  fs.writeFileSync(CACHE_PATH, JSON.stringify(newCache));
+  // Sauvegarde le cache privé (chiffré avant stockage dans le workflow)
+  fs.writeFileSync(CACHE_PATH, JSON.stringify(newCache), { mode: 0o600 });
   const reused = Object.values(newCache.stages).length;
   console.log(`\n💾 Cache de sync mis à jour (${reused} étape(s))`);
 
